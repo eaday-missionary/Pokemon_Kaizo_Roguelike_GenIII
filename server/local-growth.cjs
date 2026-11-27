@@ -7,7 +7,8 @@ function info(p) {
 	const id = p.baseSpecies.id;
 	const result = speciesData[id] || speciesData[p.baseSpecies.baseSpecies.toLowerCase().replace(/[^a-z0-9]/g, '')];
 	if (!result) throw new Error(`Missing Gen III growth data: ${id}`);
-	return result;
+	const randomized = p.battle.randomWorld?.species[id];
+	return randomized ? { ...result, growth: randomized.growth } : result;
 }
 function experience(growth, n) {
 	if (n <= 1) return 1;
@@ -51,7 +52,7 @@ function installGrowth(battle) {
 			if (p.level >= 100) continue;
 			let gain = (sent.includes(p) ? part : 0) + (shares.includes(p) ? share : 0);
 			if (p.item === 'luckyegg') gain = Math.floor(gain * 1.5);
-			gain = Math.floor(gain * 1.5); // Trainer battle; locally created Pokemon are not traded.
+			if (!battle.wild) gain = Math.floor(gain * 1.5); // Wild battles do not get the trainer bonus.
 			battle.add('-message', `${p.name} gained ${gain} XP!`);
 			let total = keys.reduce((sum, k) => sum + p.set.evs[k], 0);
 			for (const k of keys) {
@@ -62,6 +63,13 @@ function installGrowth(battle) {
 			while (p.level < 100 && p.experience >= experience(info(p).growth, p.level + 1)) {
 				const before = totals(p);
 				p.set.level = ++p.level;
+                if (battle.kaizo) {
+                 battle.levelGains ||= new Set(); battle.levelGains.add(p);
+                 battle.pendingLearning ||= [];
+                 for (const entry of battle.randomWorld.species[p.baseSpecies.id].learnset.filter(m => m.level === p.level)) {
+                  if (!p.baseMoveSlots.some(m => m.id === entry.move)) battle.pendingLearning.push({move:entry.move, level:p.level});
+                 }
+                }
 				const values = battle.spreadModify(p.baseSpecies.baseStats, p.set);
 				if (p.baseSpecies.maxHP) values.hp = p.baseSpecies.maxHP;
 				p.baseMaxhp = values.hp; p.hp += values.hp - p.maxhp; p.maxhp = values.hp;

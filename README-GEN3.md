@@ -1,5 +1,8 @@
 # Pokemon Roguelike: standalone Generation III fork
 
+The current branch replaces the practice interface described below with the
+[Kaizo starter and rival prototype](README-KAIZO.md). The engine notes remain applicable.
+
 This working fork is derived from Pokemon Showdown and Pokemon Showdown Client.
 The untouched source installation remains at `C:\Users\KoreaSeoulSouthMissi\PokemonRoguelike`.
 

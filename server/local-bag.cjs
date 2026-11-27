@@ -24,8 +24,8 @@ add('Dire Hit', { volatile: 'focusenergy' }); add('Guard Spec.', { sideCondition
 add('Poké Flute', { globalWake: true, reusable: true });
 const friendship = { energypowder: [-5, -5, -10], energyroot: [-10, -10, -15], healpowder: [-5, -5, -10], revivalherb: [-15, -15, -20] };
 const bags = new WeakMap();
-function installBag(battle) {
-	const bag = { counts: Object.fromEntries(Object.keys(ITEMS).map(id => [id, 10])), pending: null };
+function installBag(battle, counts) {
+	const bag = { counts: counts || Object.fromEntries(Object.keys(ITEMS).map(id => [id, 10])), pending: null };
 	bags.set(battle, bag);
 	battle.onEvent('LocalBag', battle.format, () => {
 		const { item, target, move } = bag.pending;
@@ -37,7 +37,7 @@ function installBag(battle) {
 function bagSnapshot(battle) {
 	const bag = bags.get(battle);
 	if (!bag) return [];
-	return Object.entries(ITEMS).map(([id, item]) => ({ id, name: item.name, count: bag.counts[id],
+	return Object.entries(ITEMS).map(([id, item]) => ({ id, name: item.name, count: bag.counts[id] || 0,
 		oneMove: !!item.oneMove, activeOnly: !!(item.stat || item.volatile || item.sideCondition), reusable: !!item.reusable }));
 }
 function canUse(item, target, move) {
@@ -104,6 +104,7 @@ function chooseBag(battle, id, targetIndex, moveIndex = 0) {
 	const side = battle.p1;
 	const bag = bags.get(battle);
 	const entry = ITEMS[id];
+	if (battle.kaizo && (!entry || entry.reusable || !(entry.hp || entry.status || entry.pp))) throw new Error('That item is banned under Kaizo rules.');
 	if (battle.ended || side.requestState !== 'move' || side.activeRequest?.forceSwitch) throw new Error('Choose a replacement Pokémon first.');
 	if (side.activeRequest?.active?.[0]?.moves.some(m => m.pp === undefined)) throw new Error('Finish the current move or recharge before using an item.');
 	if (!entry || !bag.counts[id]) throw new Error('That item is unavailable.');

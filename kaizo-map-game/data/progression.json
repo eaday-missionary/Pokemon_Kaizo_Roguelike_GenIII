@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "game": "Pokemon FireRed - standard Kaizo IronMON",
+  "purpose": "Official Kaizo IronMON challenge rules. Trainer and item/portal requirements are configured in progression-overrides.json.",
+  "sources": {
+    "officialRules": "https://gist.github.com/valiant-code/adb18d248fa0fae7da6b639e2ee8f9c1",
+    "frlgRules": "https://gist.github.com/UTDZac/a147c497424dfbd537d8c4b0c22b5621",
+    "map": "https://github.com/kelseyyoung/FRLGIronmonMap"
+  },
+  "verifiedChallengeRules": {
+    "gymOrDojo": {
+      "mustDefeatEveryTrainerBeforeLeaving": true,
+      "note": "Do not require the gym leader to be fought last unless the actual game layout requires it"
+    },
+    "dungeon": {
+      "maximumEntries": 1,
+      "storyRequiredRevisitException": true,
+      "forestsAreDungeons": false
+    },
+    "ssAnne": {
+      "rivalMustBeFirstTrainerFoughtOnShip": true
+    },
+    "lavenderTownFirstVisit": {
+      "rivalMustBeDefeatedBeforeLeaving": true
+    },
+    "seviiIslandsBeforeEliteFour": {
+      "accessAllowed": false
+    },
+    "trainerRematchesAllowed": false
+  },
+  "trainerBlockedItems": [],
+  "storyGates": []
+}

@@ -1404,7 +1404,8 @@ export class BattleActions {
 				// User stat boosts or target stat drops can possibly overflow if it goes beyond 256 in Gen 8 or prior
 				const secondaryOverflow = (secondary.boosts || secondary.self) && this.battle.gen <= 8;
 				if (typeof secondary.chance === 'undefined' ||
-					secondaryRoll < (secondaryOverflow ? secondary.chance % 256 : secondary.chance)) {
+					(this.battle.gen === 3 ? secondaryRoll <= secondary.chance :
+					secondaryRoll < (secondaryOverflow ? secondary.chance % 256 : secondary.chance))) {
 					this.moveHit(target, source, move, secondary, true, isSelf);
 				}
 			}

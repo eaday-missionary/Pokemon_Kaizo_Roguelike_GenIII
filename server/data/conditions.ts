@@ -430,6 +430,7 @@ export const Conditions: import('../sim/dex-conditions').ConditionDataTable = {
 									// this.effectState.counter should never be undefined here.
 									// However, just in case, use 1 if it is undefined.
 									const counter = this.effectState.counter || 1;
+									if (this.gen === 3) return this.random(65536) <= Math.floor(65535 / counter);
 									if (counter >= 256) {
 										return this.randomChance(1, 2 ** 32);
 									}

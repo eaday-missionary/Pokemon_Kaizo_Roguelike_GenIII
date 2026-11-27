@@ -15,7 +15,7 @@
 import { Chacha20 } from 'ts-chacha20';
 import { Utils } from '../lib/utils';
 
-export type PRNGSeed = `${'sodium' | 'gen5' | number},${string}`;
+export type PRNGSeed = `${'sodium' | 'gen5' | 'gen3' | number},${string}`;
 export type SodiumRNGSeed = ['sodium', string];
 /** 64-bit big-endian [high -> low] int */
 export type Gen5RNGSeed = [number, number, number, number];
@@ -56,7 +56,13 @@ export class PRNG {
 	}
 
 	setSeed(seed: PRNGSeed) {
-		if (seed.startsWith('sodium,')) {
+		if (seed.startsWith('gen3,')) {
+			let state = Number(seed.slice(5)) >>> 0;
+			this.rng = {
+				getSeed: () => `gen3,${state}`,
+				next: () => { state = (Math.imul(state, 0x41C64E6D) + 0x6073) >>> 0; return state >>> 16; },
+			};
+		} else if (seed.startsWith('sodium,')) {
 			this.rng = new SodiumRNG(seed.split(',') as SodiumRNGSeed);
 		} else if (seed.startsWith('gen5,')) {
 			const gen5Seed = [seed.slice(5, 9), seed.slice(9, 13), seed.slice(13, 17), seed.slice(17, 21)];
@@ -90,6 +96,11 @@ export class PRNG {
 	 */
 	random(from?: number, to?: number): number {
 		const result = this.rng.next();
+		if (this.startingSeed.startsWith('gen3,')) {
+			if (from === undefined) return result / 65536;
+			if (to === undefined) return result % Math.floor(from);
+			return Math.floor(from) + result % (Math.floor(to) - Math.floor(from));
+		}
 
 		if (from) from = Math.floor(from);
 		if (to) to = Math.floor(to);

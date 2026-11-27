@@ -1,0 +1,743 @@
+{
+  "source": "https://github.com/pret/pokefirered",
+  "retrievedAt": "2026-11-20",
+  "sources": {
+    "data__maps__MtMoon_1F__map.json": "312b2de23d9942d3326da9fe9597b25ef7c3537bcedfcafa7922d5c8b8e8d8fc",
+    "data__maps__MtMoon_1F__scripts.inc": "e4870ec3291b43a4eab54036880bd2511850350fcb104b10825052d7026f6a7c",
+    "data__maps__MtMoon_B1F__map.json": "f654d2cbc3983a0e0d161f7d4505d855aa7f06f7f614cdcc116ba029e275d36d",
+    "data__maps__MtMoon_B1F__scripts.inc": "b083bff1e5bbf4b80b708cdbec1486e15f4735067d54c71f28c0ab999932c9e4",
+    "data__maps__MtMoon_B2F__map.json": "451a05df92c5df570c121affa75c846996d3561c12e7e5d67d91814482a37ff3",
+    "data__maps__MtMoon_B2F__scripts.inc": "4d53d179f893c9c6d6af6c5b10e2a005ce83315484636a57df36d56bcc7f7898",
+    "data__maps__PewterCity_Gym__map.json": "097c4a35212ef28a7fae2974ee4ce5e3d87dbc1f9ad7c3b1aceacacaed65ad10",
+    "data__maps__PewterCity_Gym__scripts.inc": "c1e6f14fd5c437d96421b41e88609e637e81fbc5a03a2161bcdadd6c1bc45153",
+    "data__maps__PewterCity__map.json": "3ac96ddc080696a68ee46babc5db239aef29b45147614470f085f8ba72a5809d",
+    "data__maps__PewterCity__scripts.inc": "8cdad0daad04002a4dff3e9878884da4e478626ac48181ea7aa48616fe295e6d",
+    "data__maps__Route3__map.json": "7a5ca63e9f21f0a3beaab0e5970f84ebaa70f55fe9928b0105207886eb3c3815",
+    "data__maps__Route3__scripts.inc": "bfd2391d6b91d697d1686df3c3970f1a47d85dd9b3e3a86526474bc9c4bcbbec",
+    "data__maps__ViridianForest__map.json": "6d6f082604d3c220eeb2c72cb6a606403330df44c58d9ed2523cd81c53fdaba2",
+    "data__maps__ViridianForest__scripts.inc": "e079cb646b9ccc0c56301ae8dcd10776748ac73d682927368f031ba5d1c1aa85",
+    "data__scripts__trainers.inc": "d145a6d45e4143e3b215fdff82de07b78fd361aa695855e4065c043ffba36945",
+    "include__constants__opponents.h": "01ae04c7fd3837c818f1b9ef082313cfeee4c9d3907441b4e192865a626247ee",
+    "src__data__trainers.h": "b2105a3b1d1baec02d8f6a89f44bcdf6a05cbaac1d6d8872766eec49aa8555bc",
+    "src__data__trainer_parties.h": "cb135d9cbdfc52c87066374d582506830a8c93561eab2033d847331c2de00299"
+  },
+  "trainers": {
+    "T1": {
+      "trainerId": 102,
+      "constant": "TRAINER_BUG_CATCHER_RICK",
+      "gameMap": "MAP_VIRIDIAN_FOREST",
+      "script": "ViridianForest_EventScript_Rick",
+      "gamePosition": {
+        "x": 47,
+        "y": 45
+      },
+      "originalLevels": [
+        6,
+        6
+      ],
+      "effectiveLevels": [
+        9,
+        9
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/ViridianForest/map.json",
+        "data/maps/ViridianForest/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T2": {
+      "trainerId": 103,
+      "constant": "TRAINER_BUG_CATCHER_DOUG",
+      "gameMap": "MAP_VIRIDIAN_FOREST",
+      "script": "ViridianForest_EventScript_Doug",
+      "gamePosition": {
+        "x": 47,
+        "y": 29
+      },
+      "originalLevels": [
+        7,
+        7,
+        7
+      ],
+      "effectiveLevels": [
+        11,
+        11,
+        11
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/ViridianForest/map.json",
+        "data/maps/ViridianForest/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T3": {
+      "trainerId": 531,
+      "constant": "TRAINER_BUG_CATCHER_ANTHONY",
+      "gameMap": "MAP_VIRIDIAN_FOREST",
+      "script": "ViridianForest_EventScript_Anthony",
+      "gamePosition": {
+        "x": 43,
+        "y": 6
+      },
+      "originalLevels": [
+        7,
+        8
+      ],
+      "effectiveLevels": [
+        11,
+        12
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/ViridianForest/map.json",
+        "data/maps/ViridianForest/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T4": {
+      "trainerId": 532,
+      "constant": "TRAINER_BUG_CATCHER_CHARLIE",
+      "gameMap": "MAP_VIRIDIAN_FOREST",
+      "script": "ViridianForest_EventScript_Charlie",
+      "gamePosition": {
+        "x": 16,
+        "y": 5
+      },
+      "originalLevels": [
+        7,
+        7,
+        7
+      ],
+      "effectiveLevels": [
+        11,
+        11,
+        11
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/ViridianForest/map.json",
+        "data/maps/ViridianForest/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T5": {
+      "trainerId": 104,
+      "constant": "TRAINER_BUG_CATCHER_SAMMY",
+      "gameMap": "MAP_VIRIDIAN_FOREST",
+      "script": "ViridianForest_EventScript_Sammy",
+      "gamePosition": {
+        "x": 7,
+        "y": 22
+      },
+      "originalLevels": [
+        9
+      ],
+      "effectiveLevels": [
+        14
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/ViridianForest/map.json",
+        "data/maps/ViridianForest/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T8": {
+      "trainerId": 116,
+      "constant": "TRAINER_LASS_JANICE",
+      "gameMap": "MAP_ROUTE3",
+      "script": "Route3_EventScript_Janice",
+      "gamePosition": {
+        "x": 19,
+        "y": 9
+      },
+      "originalLevels": [
+        9,
+        9
+      ],
+      "effectiveLevels": [
+        14,
+        14
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/Route3/map.json",
+        "data/scripts/trainers.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T9": {
+      "trainerId": 105,
+      "constant": "TRAINER_BUG_CATCHER_COLTON",
+      "gameMap": "MAP_ROUTE3",
+      "script": "Route3_EventScript_Colton",
+      "gamePosition": {
+        "x": 12,
+        "y": 6
+      },
+      "originalLevels": [
+        10,
+        10,
+        10
+      ],
+      "effectiveLevels": [
+        15,
+        15,
+        15
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/Route3/map.json",
+        "data/scripts/trainers.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T10": {
+      "trainerId": 89,
+      "constant": "TRAINER_YOUNGSTER_BEN",
+      "gameMap": "MAP_ROUTE3",
+      "script": "Route3_EventScript_Ben",
+      "gamePosition": {
+        "x": 17,
+        "y": 4
+      },
+      "originalLevels": [
+        11,
+        11
+      ],
+      "effectiveLevels": [
+        17,
+        17
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/Route3/map.json",
+        "data/scripts/trainers.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T11": {
+      "trainerId": 106,
+      "constant": "TRAINER_BUG_CATCHER_GREG",
+      "gameMap": "MAP_ROUTE3",
+      "script": "Route3_EventScript_Greg",
+      "gamePosition": {
+        "x": 25,
+        "y": 4
+      },
+      "originalLevels": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "effectiveLevels": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/Route3/map.json",
+        "data/scripts/trainers.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T12": {
+      "trainerId": 117,
+      "constant": "TRAINER_LASS_SALLY",
+      "gameMap": "MAP_ROUTE3",
+      "script": "Route3_EventScript_Sally",
+      "gamePosition": {
+        "x": 30,
+        "y": 3
+      },
+      "originalLevels": [
+        10,
+        10
+      ],
+      "effectiveLevels": [
+        15,
+        15
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/Route3/map.json",
+        "data/scripts/trainers.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T13": {
+      "trainerId": 90,
+      "constant": "TRAINER_YOUNGSTER_CALVIN",
+      "gameMap": "MAP_ROUTE3",
+      "script": "Route3_EventScript_Calvin",
+      "gamePosition": {
+        "x": 29,
+        "y": 10
+      },
+      "originalLevels": [
+        14
+      ],
+      "effectiveLevels": [
+        21
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/Route3/map.json",
+        "data/scripts/trainers.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T14": {
+      "trainerId": 107,
+      "constant": "TRAINER_BUG_CATCHER_JAMES",
+      "gameMap": "MAP_ROUTE3",
+      "script": "Route3_EventScript_James",
+      "gamePosition": {
+        "x": 32,
+        "y": 6
+      },
+      "originalLevels": [
+        11,
+        11
+      ],
+      "effectiveLevels": [
+        17,
+        17
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/Route3/map.json",
+        "data/scripts/trainers.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T15": {
+      "trainerId": 118,
+      "constant": "TRAINER_LASS_ROBIN",
+      "gameMap": "MAP_ROUTE3",
+      "script": "Route3_EventScript_Robin",
+      "gamePosition": {
+        "x": 40,
+        "y": 11
+      },
+      "originalLevels": [
+        14
+      ],
+      "effectiveLevels": [
+        21
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/Route3/map.json",
+        "data/scripts/trainers.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T16": {
+      "trainerId": 108,
+      "constant": "TRAINER_BUG_CATCHER_KENT",
+      "gameMap": "MAP_MT_MOON_1F",
+      "script": "MtMoon_1F_EventScript_Kent",
+      "gamePosition": {
+        "x": 7,
+        "y": 26
+      },
+      "originalLevels": [
+        11,
+        11
+      ],
+      "effectiveLevels": [
+        17,
+        17
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_1F/map.json",
+        "data/maps/MtMoon_1F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T17": {
+      "trainerId": 121,
+      "constant": "TRAINER_LASS_IRIS",
+      "gameMap": "MAP_MT_MOON_1F",
+      "script": "MtMoon_1F_EventScript_Iris",
+      "gamePosition": {
+        "x": 20,
+        "y": 26
+      },
+      "originalLevels": [
+        14
+      ],
+      "effectiveLevels": [
+        21
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_1F/map.json",
+        "data/maps/MtMoon_1F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T18": {
+      "trainerId": 169,
+      "constant": "TRAINER_SUPER_NERD_JOVAN",
+      "gameMap": "MAP_MT_MOON_1F",
+      "script": "MtMoon_1F_EventScript_Jovan",
+      "gamePosition": {
+        "x": 30,
+        "y": 35
+      },
+      "originalLevels": [
+        11,
+        11
+      ],
+      "effectiveLevels": [
+        17,
+        17
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_1F/map.json",
+        "data/maps/MtMoon_1F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T19": {
+      "trainerId": 109,
+      "constant": "TRAINER_BUG_CATCHER_ROBBY",
+      "gameMap": "MAP_MT_MOON_1F",
+      "script": "MtMoon_1F_EventScript_Robby",
+      "gamePosition": {
+        "x": 36,
+        "y": 30
+      },
+      "originalLevels": [
+        10,
+        10,
+        10
+      ],
+      "effectiveLevels": [
+        15,
+        15,
+        15
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_1F/map.json",
+        "data/maps/MtMoon_1F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T20": {
+      "trainerId": 120,
+      "constant": "TRAINER_LASS_MIRIAM",
+      "gameMap": "MAP_MT_MOON_1F",
+      "script": "MtMoon_1F_EventScript_Miriam",
+      "gamePosition": {
+        "x": 33,
+        "y": 4
+      },
+      "originalLevels": [
+        11,
+        11
+      ],
+      "effectiveLevels": [
+        17,
+        17
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_1F/map.json",
+        "data/maps/MtMoon_1F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T21": {
+      "trainerId": 91,
+      "constant": "TRAINER_YOUNGSTER_JOSH",
+      "gameMap": "MAP_MT_MOON_1F",
+      "script": "MtMoon_1F_EventScript_Josh",
+      "gamePosition": {
+        "x": 13,
+        "y": 17
+      },
+      "originalLevels": [
+        10,
+        10,
+        10
+      ],
+      "effectiveLevels": [
+        15,
+        15,
+        15
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_1F/map.json",
+        "data/maps/MtMoon_1F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T22": {
+      "trainerId": 181,
+      "constant": "TRAINER_HIKER_MARCOS",
+      "gameMap": "MAP_MT_MOON_1F",
+      "script": "MtMoon_1F_EventScript_Marcos",
+      "gamePosition": {
+        "x": 7,
+        "y": 10
+      },
+      "originalLevels": [
+        10,
+        10,
+        10
+      ],
+      "effectiveLevels": [
+        15,
+        15,
+        15
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_1F/map.json",
+        "data/maps/MtMoon_1F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T23": {
+      "trainerId": 352,
+      "constant": "TRAINER_TEAM_ROCKET_GRUNT_2",
+      "gameMap": "MAP_MT_MOON_B2F",
+      "script": "MtMoon_B2F_EventScript_Grunt2",
+      "gamePosition": {
+        "x": 18,
+        "y": 27
+      },
+      "originalLevels": [
+        11,
+        11,
+        11
+      ],
+      "effectiveLevels": [
+        17,
+        17,
+        17
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_B2F/map.json",
+        "data/maps/MtMoon_B2F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T24": {
+      "trainerId": 353,
+      "constant": "TRAINER_TEAM_ROCKET_GRUNT_3",
+      "gameMap": "MAP_MT_MOON_B2F",
+      "script": "MtMoon_B2F_EventScript_Grunt3",
+      "gamePosition": {
+        "x": 35,
+        "y": 12
+      },
+      "originalLevels": [
+        11,
+        11
+      ],
+      "effectiveLevels": [
+        17,
+        17
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_B2F/map.json",
+        "data/maps/MtMoon_B2F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T25": {
+      "trainerId": 354,
+      "constant": "TRAINER_TEAM_ROCKET_GRUNT_4",
+      "gameMap": "MAP_MT_MOON_B2F",
+      "script": "MtMoon_B2F_EventScript_Grunt4",
+      "gamePosition": {
+        "x": 37,
+        "y": 21
+      },
+      "originalLevels": [
+        13,
+        13
+      ],
+      "effectiveLevels": [
+        20,
+        20
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_B2F/map.json",
+        "data/maps/MtMoon_B2F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T26": {
+      "trainerId": 351,
+      "constant": "TRAINER_TEAM_ROCKET_GRUNT",
+      "gameMap": "MAP_MT_MOON_B2F",
+      "script": "MtMoon_B2F_EventScript_Grunt1",
+      "gamePosition": {
+        "x": 12,
+        "y": 20
+      },
+      "originalLevels": [
+        13,
+        13
+      ],
+      "effectiveLevels": [
+        20,
+        20
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_B2F/map.json",
+        "data/maps/MtMoon_B2F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T27": {
+      "trainerId": 170,
+      "constant": "TRAINER_SUPER_NERD_MIGUEL",
+      "gameMap": "MAP_MT_MOON_B2F",
+      "script": "MtMoon_B2F_EventScript_Miguel",
+      "gamePosition": {
+        "x": 13,
+        "y": 11
+      },
+      "originalLevels": [
+        12,
+        12,
+        12
+      ],
+      "effectiveLevels": [
+        18,
+        18,
+        18
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/MtMoon_B2F/map.json",
+        "data/maps/MtMoon_B2F/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T292": {
+      "trainerId": 142,
+      "constant": "TRAINER_CAMPER_LIAM",
+      "gameMap": "MAP_PEWTER_CITY_GYM",
+      "script": "PewterCity_Gym_EventScript_Liam",
+      "gamePosition": {
+        "x": 3,
+        "y": 8
+      },
+      "originalLevels": [
+        10,
+        11
+      ],
+      "effectiveLevels": [
+        15,
+        17
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/PewterCity_Gym/map.json",
+        "data/maps/PewterCity_Gym/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    },
+    "T293": {
+      "trainerId": 414,
+      "constant": "TRAINER_LEADER_BROCK",
+      "gameMap": "MAP_PEWTER_CITY_GYM",
+      "script": "PewterCity_Gym_EventScript_Brock",
+      "gamePosition": {
+        "x": 6,
+        "y": 5
+      },
+      "originalLevels": [
+        12,
+        14
+      ],
+      "effectiveLevels": [
+        18,
+        18,
+        18,
+        18,
+        21
+      ],
+      "verification": "verified-source-join",
+      "evidence": [
+        "data/maps/PewterCity_Gym/map.json",
+        "data/maps/PewterCity_Gym/scripts.inc",
+        "include/constants/opponents.h",
+        "src/data/trainers.h",
+        "src/data/trainer_parties.h"
+      ]
+    }
+  }
+}

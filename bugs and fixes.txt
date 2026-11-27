@@ -1,0 +1,9 @@
+Get rid of all the portals in Saffron Gym except for the entrance and exit portal.
+
+The team rocket grunt fight in celadon city needs a trainer ID, and he needs to be a full trainer with a block of code written out in "progression-overrides.json". Make him block "Rocket Hideout:0:a"
+
+Make sure that EVERY trainer on Victory Road 1F, and Victory Road 3F has Smart AI. Not on floor 2 though, just normal trainer AI on Victory Road 2F.
+
+On route 23 - League approach, there are some missing hidden items. that should be there. Check in C:\Users\KoreaSeoulSouthMissi\codex-tools\PokemonRoguelike-gen3\kaizo-map-game to find where they should go.
+
+Make sure that the rival's level 95 pokemon during the final champion battle is the same randomized starter pokemon that the rival got from the lab.

@@ -412,7 +412,8 @@ export const Scripts: ModdedBattleScriptsData = {
         let hits = move.multihit;
         if (Array.isArray(hits)) {
           if (hits[0] === 2 && hits[1] === 5) {
-            hits = this.battle.sample([2, 2, 2, 3, 3, 3, 4, 5]);
+            const roll = this.battle.random(4);
+            hits = roll > 1 ? this.battle.random(4) + 2 : roll + 2;
           } else {
             hits = this.battle.random(hits[0], hits[1] + 1);
           }

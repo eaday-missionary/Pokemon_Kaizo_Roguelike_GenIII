@@ -14,6 +14,10 @@ button.primary { background: #245c45; border-color: #77c49c; }
 label { display: flex; flex-direction: column; gap: 4px; }
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+#starter-options { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+#starter-options .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: .85rem; }
+#starter-options img { image-rendering: pixelated; }
+#starter-options section { padding: 12px; }
 .stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
 .stats input { width: 100%; padding: 7px; }
 details { margin-top: 14px; } summary { cursor: pointer; margin-bottom: 10px; }
@@ -83,3 +87,112 @@ progress { width: 100%; accent-color: #78cf9a; }
 #explanations { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; margin-top:18px; }
 #explanations details { padding:12px; border:1px solid #71849b; border-radius:6px; }
 #explanations p { white-space:pre-wrap; }
+
+#bag-menu { margin: 1rem 0; padding: 1rem; border: 1px solid #546174; border-radius: .5rem; }
+#bag-label { cursor: pointer; font-weight: bold; }
+#bag-contents .toolbar { margin-top: .75rem; }
+.opponent-moves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem 1.5rem; padding-left: 1.5rem; text-align: left; }
+/* The original atlas is cropped at draw time; no alternate map artwork. */
+#map-canvas { display: block; max-width: 100%; height: auto; background: #111; cursor: pointer; border: 1px solid #687386; }
+#map-notice { color: #e8bd69; }
+#map-controls button { margin: 4px; }
+#map-save-status { font-size: .9em; }
+
+/* Compact, grouped battle actions and readable move cards. */
+#actions { gap: 8px; }
+#actions button { min-height: 90px; padding: 10px; text-align: left; }
+.move-name { display: block; font-size: 1.05rem; border-bottom: 1px solid #71849b; padding-bottom: 5px; margin-bottom: 5px; }
+.move-meta { display: block; font-size: .85rem; line-height: 1.5; }
+.move-power { margin-top: 4px; font-size: .9rem; }
+#battle-tools, #switches { gap: 6px; margin-top: 8px; }
+.test-tools { margin-top: 10px; font-size: .85rem; }
+#map-connections { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px; }
+#map-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 4px; }
+#map-controls button { margin: 0; text-align: left; }
+#bag-menu { padding: 10px; margin: 10px 0; }
+dialog { max-width: 360px; border: 1px solid #71849b; border-radius: 8px; padding: 20px; }
+dialog::backdrop { background: #0009; }
+
+#map-terrain { display: inline-block; padding: .5rem .75rem; border: 1px solid #708090; border-radius: .35rem; }
+
+/* Dense game layout: keep controls visible without shrinking readable text. */
+:root { font-size: 15px; line-height: 1.3; }
+header, main { padding: 10px 16px; }
+header { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 18px; padding-bottom: 0; }
+header h1 { margin: 0; font-size: 1.6rem; }
+header p { margin: 0; font-size: .9rem; }
+section, .member { padding: 12px; margin-bottom: 10px; }
+h3 { margin: 6px 0; }
+button, select, input { padding: 6px 10px; }
+.toolbar { gap: 6px; margin: 6px 0; }
+summary { margin-bottom: 0; }
+details[open] > summary { margin-bottom: 6px; }
+#bag-menu { padding: 7px 10px; margin: 6px 0; }
+.battle-layout { gap: 12px; grid-template-columns: minmax(0, 2.2fr) minmax(240px, 1fr); }
+.field { gap: 10px; }
+.field article { padding: 10px; display: grid; grid-template-columns: minmax(0, 1fr) 112px; align-content: start; gap: 3px 6px; }
+.field article > h3, .field article > .team-indicators, .field article > progress, .field article > p, .field article > section, .field article > ol { grid-column: 1 / -1; }
+.field article > h3 { margin: 0; font-size: 1rem; }
+.team-indicators { padding: 2px 0; }
+.pokemon-info { min-width: 0; align-self: center; }
+.pokemon-info p, .field article > p { margin: 2px 0; font-size: .9rem; }
+.pokemon-info .xp-indicator { margin-top: 1px; font-size: 11px; }
+.sprite-stage { height: 112px; align-self: center; }
+.pokemon-sprite { width: 112px; height: 112px; }
+.substitute-sprite { width: 88px; height: 88px; }
+.field progress { display: block; height: 9px; margin-top: 3px; }
+.field section { padding: 6px; margin: 2px 0 0; border-radius: 6px; }
+.field section h4 { margin: 0 0 4px; font-size: .85rem; }
+.field .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px 6px; font-size: .8rem; }
+.opponent-moves { margin: 2px 0; gap: 2px 18px; font-size: .85rem; }
+#field-status, #battle-status { margin: 5px 0; font-size: .9rem; }
+#field-status:empty, .toolbar:empty { display: none; }
+#actions { align-items: stretch; grid-auto-rows: 1fr; gap: 6px; }
+#actions button { min-height: 86px; height: 100%; padding: 7px 9px; display: flex; flex-direction: column; gap: 3px; justify-content: flex-start; }
+.move-name { font-size: .95rem; padding-bottom: 3px; margin: 0; width: 100%; }
+.move-meta, .move-context { font-size: .8rem; line-height: 1.25; }
+.move-properties { display: flex; align-items: center; flex-wrap: wrap; gap: 3px 12px; font-size: .8rem; margin-top: auto; }
+.move-properties .move-power { display: inline; margin: 0; font-size: inherit; }
+.move-properties .effectiveness { font-size: 18px; line-height: 1; margin: 0; }
+.move-restriction { font-size: .75rem; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#switches, #battle-tools { margin: 5px 0; }
+.test-tools { margin-top: 5px; }
+#log { height: 400px; max-height: 55vh; padding: 8px; font-size: .9rem; }
+#log p { margin: 0 0 7px; }
+#explanations { gap: 6px; margin-top: 8px; }
+#explanations details { padding: 7px; margin-top: 0; font-size: .85rem; }
+#world-map p { margin: 5px 0; font-size: .9rem; }
+#world-map #map-terrain { margin: 0; padding: 4px 8px; font-size: .85rem; }
+.map-layout { display: grid; grid-template-columns: minmax(0, max-content) minmax(240px, 1fr); align-items: start; gap: 14px; margin-top: 8px; }
+.map-sidebar { min-width: 0; }
+.map-sidebar h3 { margin-top: 0; }
+.map-sidebar details { margin-top: 8px; }
+#map-canvas { max-height: 400px; width: auto; max-width: 100%; object-fit: contain; }
+#map-connections { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+#map-connections button, #map-controls button { font-size: .85rem; padding: 6px 8px; }
+#map-save-status { color: #b3c0d1; }
+#tm-test-menu { margin-top: 8px; font-size: .85rem; }
+@media (max-width: 800px) {
+ .battle-layout { grid-template-columns: minmax(0, 1fr) 200px; gap: 8px; }
+ .field { gap: 6px; }
+ .field article { grid-template-columns: minmax(0,1fr) 80px; padding: 8px; }
+ .sprite-stage { height: 88px; }
+ .pokemon-sprite { width: 88px; height: 88px; }
+ .map-layout { grid-template-columns: minmax(0,1fr) minmax(200px,1fr); gap: 10px; }
+}
+@media (max-width: 600px) {
+ header, main { padding: 8px 10px; }
+ header p { font-size: .8rem; }
+ section { padding: 9px; }
+ .battle-layout { grid-template-columns: 1fr; }
+ .field { grid-template-columns: 1fr; }
+ .field article { grid-template-columns: minmax(0,1fr) 104px; }
+ .sprite-stage { height: 104px; }
+ .pokemon-sprite { width: 104px; height: 104px; }
+ #actions button { min-height: 112px; padding: 6px; }
+ .move-meta, .move-context { font-size: .75rem; }
+ .move-properties { gap: 3px 7px; }
+ #log { height: 170px; }
+ .map-layout { grid-template-columns: minmax(0,1fr); }
+ #map-canvas { max-height: 320px; }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "trainers": {
+    "T1": {
+      "name": "Bug Catcher Rick",
+      "mandatory": true,
+      "blockedItems": [
+        "I2"
+      ],
+      "blockedTrainers": [],
+      "blockedConnections": [
+        "Viridian Forest:1:a"
+      ]
+    }
+  }
+}

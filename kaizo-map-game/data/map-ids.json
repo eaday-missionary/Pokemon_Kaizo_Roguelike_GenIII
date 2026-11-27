@@ -1,0 +1,2635 @@
+{
+  "trainers": {
+    "T1": {
+      "name": "Bug Catcher Rick",
+      "x": 828,
+      "y": 4247
+    },
+    "T2": {
+      "name": "Bug Catcher Doug",
+      "x": 825,
+      "y": 3989
+    },
+    "T3": {
+      "name": "Bug Catcher Anthony",
+      "x": 767,
+      "y": 3627
+    },
+    "T4": {
+      "name": "Bug Catcher Charlie",
+      "x": 345,
+      "y": 3602
+    },
+    "T5": {
+      "name": "Bug Catcher Sammy",
+      "x": 193,
+      "y": 3884
+    },
+    "T6": {
+      "name": "Rival (First)",
+      "x": 484,
+      "y": 3115
+    },
+    "T7": {
+      "name": "Rival (Second)",
+      "x": 456,
+      "y": 3115
+    },
+    "T8": {
+      "name": "Lass Janice",
+      "x": 1838,
+      "y": 1259
+    },
+    "T9": {
+      "name": "Bug Catcher Colton",
+      "x": 1725,
+      "y": 1207
+    },
+    "T10": {
+      "name": "Youngster Ben",
+      "x": 1810,
+      "y": 1179
+    },
+    "T11": {
+      "name": "Bug Catcher Greg",
+      "x": 1941,
+      "y": 1181
+    },
+    "T12": {
+      "name": "Lass Sally",
+      "x": 2015,
+      "y": 1163
+    },
+    "T13": {
+      "name": "Youngster Calvin",
+      "x": 2000,
+      "y": 1271
+    },
+    "T14": {
+      "name": "Bug Catcher James",
+      "x": 2045,
+      "y": 1211
+    },
+    "T15": {
+      "name": "Lass Robin",
+      "x": 2175,
+      "y": 1288
+    },
+    "T16": {
+      "name": "Bug Catcher Kent",
+      "x": 1819,
+      "y": 513
+    },
+    "T17": {
+      "name": "Lass Iris",
+      "x": 2027,
+      "y": 497
+    },
+    "T18": {
+      "name": "Super Nerd Jovan",
+      "x": 2189,
+      "y": 642
+    },
+    "T19": {
+      "name": "Bug Catcher Robby",
+      "x": 2284,
+      "y": 564
+    },
+    "T20": {
+      "name": "Lass Miriam",
+      "x": 2165,
+      "y": 203
+    },
+    "T21": {
+      "name": "Youngster Josh",
+      "x": 1915,
+      "y": 358
+    },
+    "T22": {
+      "name": "Hiker Marcos",
+      "x": 1802,
+      "y": 230
+    },
+    "T23": {
+      "name": "Team Rocket Grunt",
+      "x": 3524,
+      "y": 494
+    },
+    "T24": {
+      "name": "Team Rocket Grunt",
+      "x": 3797,
+      "y": 256
+    },
+    "T25": {
+      "name": "Team Rocket Grunt",
+      "x": 3826,
+      "y": 398
+    },
+    "T26": {
+      "name": "Team Rocket Grunt",
+      "x": 3424,
+      "y": 380
+    },
+    "T27": {
+      "name": "Super Nerd Miguel",
+      "x": 3441,
+      "y": 236
+    },
+    "T28": {
+      "name": "Lass Crissy",
+      "x": 3699,
+      "y": 846
+    },
+    "T29": {
+      "name": "Rival",
+      "x": 4591,
+      "y": 649
+    },
+    "T30": {
+      "name": "Bug Catcher Cale",
+      "x": 4607,
+      "y": 491
+    },
+    "T31": {
+      "name": "Lass Ali",
+      "x": 4574,
+      "y": 444
+    },
+    "T32": {
+      "name": "Youngster Timmy",
+      "x": 4607,
+      "y": 397
+    },
+    "T33": {
+      "name": "Lass Reli",
+      "x": 4574,
+      "y": 347
+    },
+    "T34": {
+      "name": "Camper Ethan",
+      "x": 4607,
+      "y": 299
+    },
+    "T35": {
+      "name": "Team Rocket Grunt",
+      "x": 4607,
+      "y": 239
+    },
+    "T36": {
+      "name": "Camper Shane",
+      "x": 4496,
+      "y": 332
+    },
+    "T37": {
+      "name": "Hiker Franklin",
+      "x": 4973,
+      "y": 63
+    },
+    "T38": {
+      "name": "Hiker Wayne",
+      "x": 5069,
+      "y": 107
+    },
+    "T39": {
+      "name": "Youngster Joey",
+      "x": 5089,
+      "y": 26
+    },
+    "T40": {
+      "name": "Youngster Dan",
+      "x": 5152,
+      "y": 61
+    },
+    "T41": {
+      "name": "Picknicker Kelsey",
+      "x": 5151,
+      "y": 122
+    },
+    "T42": {
+      "name": "Hiker Nob",
+      "x": 5229,
+      "y": 140
+    },
+    "T43": {
+      "name": "Camper Flint",
+      "x": 5249,
+      "y": 59
+    },
+    "T44": {
+      "name": "Youngster Chad",
+      "x": 5375,
+      "y": 75
+    },
+    "T45": {
+      "name": "Lass Haley",
+      "x": 5472,
+      "y": 76
+    },
+    "T46": {
+      "name": "Rocket Grunt",
+      "x": 4759,
+      "y": 731
+    },
+    "T47": {
+      "name": "Bug Catcher Keigo",
+      "x": 4464,
+      "y": 2813
+    },
+    "T48": {
+      "name": "Camper Ricky",
+      "x": 4609,
+      "y": 2892
+    },
+    "T49": {
+      "name": "Picknicker Nancy",
+      "x": 4625,
+      "y": 2892
+    },
+    "T50": {
+      "name": "Bug Catcher Elijah",
+      "x": 4736,
+      "y": 2956
+    },
+    "T51": {
+      "name": "Picknicker Isabelle",
+      "x": 4625,
+      "y": 3068
+    },
+    "T52": {
+      "name": "Camper Jeff",
+      "x": 4625,
+      "y": 3086
+    },
+    "T53": {
+      "name": "Youngster Eddie",
+      "x": 5298,
+      "y": 3484
+    },
+    "T54": {
+      "name": "Gamer Hugo",
+      "x": 5249,
+      "y": 3630
+    },
+    "T55": {
+      "name": "Youngster Dave",
+      "x": 5441,
+      "y": 3548
+    },
+    "T56": {
+      "name": "Youngster Dillon",
+      "x": 5485,
+      "y": 3487
+    },
+    "T57": {
+      "name": "Engineer Bernie",
+      "x": 5505,
+      "y": 3643
+    },
+    "T58": {
+      "name": "Gamer Jasper",
+      "x": 5600,
+      "y": 3596
+    },
+    "T59": {
+      "name": "Gamer Darian",
+      "x": 5793,
+      "y": 3420
+    },
+    "T60": {
+      "name": "Engineer Braxton",
+      "x": 5666,
+      "y": 3485
+    },
+    "T61": {
+      "name": "Youngster Yasu",
+      "x": 5793,
+      "y": 3547
+    },
+    "T62": {
+      "name": "Gamer Dirk",
+      "x": 5905,
+      "y": 3614
+    },
+    "T63": {
+      "name": "Gentleman Thomas",
+      "x": 5376,
+      "y": 4160
+    },
+    "T64": {
+      "name": "Gentleman Arthur",
+      "x": 5264,
+      "y": 4183
+    },
+    "T65": {
+      "name": "Youngster Tyler",
+      "x": 5106,
+      "y": 4188
+    },
+    "T66": {
+      "name": "Lass Ann",
+      "x": 5135,
+      "y": 4165
+    },
+    "T67": {
+      "name": "Sailor Duncan",
+      "x": 5708,
+      "y": 4096
+    },
+    "T68": {
+      "name": "Sailor Leonard",
+      "x": 5687,
+      "y": 4138
+    },
+    "T69": {
+      "name": "Sailor Dylan",
+      "x": 5647,
+      "y": 4117
+    },
+    "T70": {
+      "name": "Sailor Huey",
+      "x": 5570,
+      "y": 4121
+    },
+    "T71": {
+      "name": "Sailor Phillip",
+      "x": 5510,
+      "y": 4083
+    },
+    "T72": {
+      "name": "Fisherman Barny",
+      "x": 5541,
+      "y": 4083
+    },
+    "T73": {
+      "name": "Sailor Edmond",
+      "x": 4800,
+      "y": 4000
+    },
+    "T74": {
+      "name": "Sailor Trevor",
+      "x": 4709,
+      "y": 3979
+    },
+    "T75": {
+      "name": "Fisherman Dale",
+      "x": 5174,
+      "y": 3766
+    },
+    "T76": {
+      "name": "Gentleman Brooks",
+      "x": 5136,
+      "y": 3746
+    },
+    "T77": {
+      "name": "Lass Dawn",
+      "x": 5282,
+      "y": 3717
+    },
+    "T78": {
+      "name": "Gentleman Lamar",
+      "x": 5256,
+      "y": 3760
+    },
+    "T79": {
+      "name": "Rival",
+      "x": 5471,
+      "y": 3723
+    },
+    "T80": {
+      "name": "Picknicker Alicia",
+      "x": 5218,
+      "y": 954
+    },
+    "T81": {
+      "name": "Hiker Jeremy",
+      "x": 5311,
+      "y": 1068
+    },
+    "T82": {
+      "name": "Camper Chris",
+      "x": 5410,
+      "y": 909
+    },
+    "T83": {
+      "name": "Bug Catcher Brent",
+      "x": 5399,
+      "y": 814
+    },
+    "T84": {
+      "name": "Bug Catcher Conner",
+      "x": 5776,
+      "y": 908
+    },
+    "T85": {
+      "name": "Hiker Brice",
+      "x": 5809,
+      "y": 830
+    },
+    "T86": {
+      "name": "Picknicker Caitlin",
+      "x": 5956,
+      "y": 939
+    },
+    "T87": {
+      "name": "Camper Drew",
+      "x": 5568,
+      "y": 891
+    },
+    "T88": {
+      "name": "Hiker Alan",
+      "x": 5971,
+      "y": 1050
+    },
+    "T89": {
+      "name": "Picknicker Heidi",
+      "x": 6291,
+      "y": 1228
+    },
+    "T90": {
+      "name": "Pokémaniac Ashton",
+      "x": 6467,
+      "y": 305
+    },
+    "T91": {
+      "name": "Hiker Lenny",
+      "x": 6145,
+      "y": 228
+    },
+    "T92": {
+      "name": "Hiker Oliver",
+      "x": 6117,
+      "y": 468
+    },
+    "T93": {
+      "name": "Hiker Lucas",
+      "x": 6355,
+      "y": 422
+    },
+    "T94": {
+      "name": "Picknicker Leah",
+      "x": 6756,
+      "y": 534
+    },
+    "T95": {
+      "name": "Picknicker Ariana",
+      "x": 6659,
+      "y": 582
+    },
+    "T96": {
+      "name": "Picknicker Dana",
+      "x": 6452,
+      "y": 595
+    },
+    "T97": {
+      "name": "Pokémaniac Winston",
+      "x": 7276,
+      "y": 707
+    },
+    "T98": {
+      "name": "Picknicker Martha",
+      "x": 7051,
+      "y": 674
+    },
+    "T99": {
+      "name": "Pokémaniac Steve",
+      "x": 7180,
+      "y": 516
+    },
+    "T100": {
+      "name": "Hiker Allen",
+      "x": 7392,
+      "y": 324
+    },
+    "T101": {
+      "name": "Hiker Eric",
+      "x": 7468,
+      "y": 228
+    },
+    "T102": {
+      "name": "Picknicker Sofia",
+      "x": 6992,
+      "y": 389
+    },
+    "T103": {
+      "name": "Hiker Dudley",
+      "x": 6896,
+      "y": 319
+    },
+    "T104": {
+      "name": "Pokémaniac Cooper",
+      "x": 6848,
+      "y": 247
+    },
+    "T105": {
+      "name": "Picknicker Carol",
+      "x": 6256,
+      "y": 1764
+    },
+    "T106": {
+      "name": "Hiker Clark",
+      "x": 6211,
+      "y": 1788
+    },
+    "T107": {
+      "name": "Hiker Trent",
+      "x": 6209,
+      "y": 1884
+    },
+    "T108": {
+      "name": "Pokémaniac Herman",
+      "x": 6389,
+      "y": 1922
+    },
+    "T109": {
+      "name": "Lass Julia",
+      "x": 5982,
+      "y": 2301
+    },
+    "T110": {
+      "name": "Gamer Rich",
+      "x": 5868,
+      "y": 2317
+    },
+    "T111": {
+      "name": "Super Nerd Glenn",
+      "x": 5808,
+      "y": 2171
+    },
+    "T112": {
+      "name": "Twins Eli & Anne",
+      "x": 5585,
+      "y": 2130
+    },
+    "T113": {
+      "name": "Lass Paige",
+      "x": 5451,
+      "y": 2124
+    },
+    "T114": {
+      "name": "Super Nerd Leslie",
+      "x": 5451,
+      "y": 2141
+    },
+    "T115": {
+      "name": "Lass Andrea",
+      "x": 5451,
+      "y": 2161
+    },
+    "T116": {
+      "name": "Lass Megan",
+      "x": 5451,
+      "y": 2177
+    },
+    "T117": {
+      "name": "Biker Jaren",
+      "x": 5458,
+      "y": 2281
+    },
+    "T118": {
+      "name": "Biker Ricardo",
+      "x": 5276,
+      "y": 2326
+    },
+    "T119": {
+      "name": "Gamer Stan",
+      "x": 5326,
+      "y": 2128
+    },
+    "T120": {
+      "name": "Super Nerd Aidan",
+      "x": 5135,
+      "y": 2174
+    },
+    "T121": {
+      "name": "Team Rocket Grunt",
+      "x": 2566,
+      "y": 2716
+    },
+    "T122": {
+      "name": "Team Rocket Grunt",
+      "x": 2887,
+      "y": 2765
+    },
+    "T123": {
+      "name": "Team Rocket Grunt",
+      "x": 2598,
+      "y": 3085
+    },
+    "T124": {
+      "name": "Team Rocket Grunt",
+      "x": 2663,
+      "y": 2924
+    },
+    "T125": {
+      "name": "Team Rocket Grunt",
+      "x": 2837,
+      "y": 3005
+    },
+    "T126": {
+      "name": "Team Rocket Grunt",
+      "x": 2830,
+      "y": 3234
+    },
+    "T127": {
+      "name": "Team Rocket Grunt",
+      "x": 3277,
+      "y": 2717
+    },
+    "T128": {
+      "name": "Team Rocket Grunt",
+      "x": 3004,
+      "y": 2893
+    },
+    "T129": {
+      "name": "Team Rocket Grunt",
+      "x": 3093,
+      "y": 3059
+    },
+    "T130": {
+      "name": "Team Rocket Grunt",
+      "x": 3285,
+      "y": 3253
+    },
+    "T131": {
+      "name": "Team Rocket Grunt",
+      "x": 3334,
+      "y": 3254
+    },
+    "T132": {
+      "name": "Giovanni",
+      "x": 3333,
+      "y": 3095
+    },
+    "T133": {
+      "name": "Rival",
+      "x": 6775,
+      "y": 2793
+    },
+    "T134": {
+      "name": "Channeler Carly",
+      "x": 6664,
+      "y": 2563
+    },
+    "T135": {
+      "name": "Channeler Patricia",
+      "x": 6679,
+      "y": 2641
+    },
+    "T136": {
+      "name": "Channeler Hope",
+      "x": 6711,
+      "y": 2481
+    },
+    "T137": {
+      "name": "Channeler Laurel",
+      "x": 6792,
+      "y": 2240
+    },
+    "T138": {
+      "name": "Channeler Jody",
+      "x": 6758,
+      "y": 2338
+    },
+    "T139": {
+      "name": "Channeler Paula",
+      "x": 6583,
+      "y": 2325
+    },
+    "T140": {
+      "name": "Channeler Tammy",
+      "x": 6822,
+      "y": 1953
+    },
+    "T141": {
+      "name": "Channeler Karina",
+      "x": 6631,
+      "y": 2036
+    },
+    "T142": {
+      "name": "Channeler Janae",
+      "x": 6694,
+      "y": 2097
+    },
+    "T143": {
+      "name": "Channeler Ruth",
+      "x": 6694,
+      "y": 1906
+    },
+    "T144": {
+      "name": "Channeler Angelica",
+      "x": 6727,
+      "y": 1715
+    },
+    "T145": {
+      "name": "Channeler Jennifer",
+      "x": 6806,
+      "y": 1651
+    },
+    "T146": {
+      "name": "Channeler Emilia",
+      "x": 6663,
+      "y": 1650
+    },
+    "T147": {
+      "name": "Team Rocket Grunt",
+      "x": 6662,
+      "y": 1429
+    },
+    "T148": {
+      "name": "Team Rocket Grunt",
+      "x": 6728,
+      "y": 1396
+    },
+    "T149": {
+      "name": "Team Rocket Grunt",
+      "x": 6662,
+      "y": 1363
+    },
+    "T150": {
+      "name": "Fisherman Ned",
+      "x": 6417,
+      "y": 2907
+    },
+    "T151": {
+      "name": "Fisherman Chip",
+      "x": 6289,
+      "y": 3037
+    },
+    "T152": {
+      "name": "Fisherman Hank",
+      "x": 6400,
+      "y": 3148
+    },
+    "T153": {
+      "name": "Fisherman Elliot",
+      "x": 6353,
+      "y": 3340
+    },
+    "T154": {
+      "name": "Young Couple Gia & Jes",
+      "x": 6450,
+      "y": 3402
+    },
+    "T155": {
+      "name": "Rocker Luca",
+      "x": 6288,
+      "y": 3841
+    },
+    "T156": {
+      "name": "Camper Justin",
+      "x": 6304,
+      "y": 3979
+    },
+    "T157": {
+      "name": "Fisherman Andrew",
+      "x": 6432,
+      "y": 4122
+    },
+    "T158": {
+      "name": "Picknicker Alma",
+      "x": 6366,
+      "y": 4405
+    },
+    "T159": {
+      "name": "Birdkeeper Sebastian",
+      "x": 6385,
+      "y": 4492
+    },
+    "T160": {
+      "name": "Picknicker Susie",
+      "x": 6230,
+      "y": 4490
+    },
+    "T161": {
+      "name": "Beauty Lola",
+      "x": 6068,
+      "y": 4426
+    },
+    "T162": {
+      "name": "Beauty Sheila",
+      "x": 6048,
+      "y": 4426
+    },
+    "T163": {
+      "name": "Picknicker Valerie",
+      "x": 5936,
+      "y": 4474
+    },
+    "T164": {
+      "name": "Picknicker Gwen",
+      "x": 5840,
+      "y": 4492
+    },
+    "T165": {
+      "name": "Birdkeeper Robert",
+      "x": 5521,
+      "y": 4540
+    },
+    "T166": {
+      "name": "Birdkeeper Perry",
+      "x": 5633,
+      "y": 4398
+    },
+    "T167": {
+      "name": "Biker Jared",
+      "x": 5600,
+      "y": 4441
+    },
+    "T168": {
+      "name": "Birdkeeper Carter",
+      "x": 5104,
+      "y": 4411
+    },
+    "T169": {
+      "name": "Birdkeeper Mitch",
+      "x": 5123,
+      "y": 4460
+    },
+    "T170": {
+      "name": "Birdkeeper Beck",
+      "x": 5153,
+      "y": 4539
+    },
+    "T171": {
+      "name": "Birdkeeper Marlon",
+      "x": 5248,
+      "y": 4575
+    },
+    "T172": {
+      "name": "Birdkeeper Donald",
+      "x": 5279,
+      "y": 4872
+    },
+    "T173": {
+      "name": "Birdkeeper Benny",
+      "x": 5279,
+      "y": 5070
+    },
+    "T174": {
+      "name": "Twins Kiri & Jan",
+      "x": 5187,
+      "y": 5135
+    },
+    "T175": {
+      "name": "Biker Gerald",
+      "x": 5104,
+      "y": 4904
+    },
+    "T176": {
+      "name": "Biker Malik",
+      "x": 5104,
+      "y": 4857
+    },
+    "T177": {
+      "name": "Biker Isaac",
+      "x": 5104,
+      "y": 4807
+    },
+    "T178": {
+      "name": "Biker Lukas",
+      "x": 5153,
+      "y": 4844
+    },
+    "T179": {
+      "name": "Picknicker Becky",
+      "x": 4672,
+      "y": 5076
+    },
+    "T180": {
+      "name": "Crush Kin Ron & Mya",
+      "x": 4461,
+      "y": 5067
+    },
+    "T181": {
+      "name": "Picknicker Celia",
+      "x": 4288,
+      "y": 5066
+    },
+    "T182": {
+      "name": "Biker Ernest",
+      "x": 4847,
+      "y": 5160
+    },
+    "T183": {
+      "name": "Biker Alex",
+      "x": 4785,
+      "y": 5147
+    },
+    "T184": {
+      "name": "Beauty Grace",
+      "x": 4705,
+      "y": 5150
+    },
+    "T185": {
+      "name": "Beauty Olivia",
+      "x": 4640,
+      "y": 5150
+    },
+    "T186": {
+      "name": "Picknicker Kindra",
+      "x": 4540,
+      "y": 5161
+    },
+    "T187": {
+      "name": "Birdkeeper Chester",
+      "x": 4433,
+      "y": 5174
+    },
+    "T188": {
+      "name": "Birdkeeper Edwin",
+      "x": 4272,
+      "y": 5149
+    },
+    "T189": {
+      "name": "Picknicker Yazmin",
+      "x": 4177,
+      "y": 5163
+    },
+    "T190": {
+      "name": "Birdkeeper Jacob",
+      "x": 2849,
+      "y": 5178
+    },
+    "T191": {
+      "name": "Birdkeeper Ramiro",
+      "x": 2768,
+      "y": 5195
+    },
+    "T192": {
+      "name": "Birdkeeper Wilton",
+      "x": 2736,
+      "y": 5149
+    },
+    "T193": {
+      "name": "Young Couple Lea & Jed",
+      "x": 2593,
+      "y": 2157
+    },
+    "T194": {
+      "name": "Cue Ball Camron",
+      "x": 2208,
+      "y": 2302
+    },
+    "T195": {
+      "name": "Biker Ruben",
+      "x": 2240,
+      "y": 2273
+    },
+    "T196": {
+      "name": "Biker Hideo",
+      "x": 2269,
+      "y": 2302
+    },
+    "T197": {
+      "name": "Cue Ball Luke",
+      "x": 2305,
+      "y": 2273
+    },
+    "T198": {
+      "name": "Cue Ball Koji",
+      "x": 2334,
+      "y": 2302
+    },
+    "T199": {
+      "name": "Biker Lao",
+      "x": 2364,
+      "y": 2273
+    },
+    "T200": {
+      "name": "Biker Virgil",
+      "x": 2178,
+      "y": 2696
+    },
+    "T201": {
+      "name": "Cue Ball Isaiah",
+      "x": 2289,
+      "y": 2696
+    },
+    "T202": {
+      "name": "Cue Ball Raul",
+      "x": 2382,
+      "y": 2809
+    },
+    "T203": {
+      "name": "Biker Billy",
+      "x": 2221,
+      "y": 2991
+    },
+    "T204": {
+      "name": "Cue Ball Jamal",
+      "x": 2144,
+      "y": 3370
+    },
+    "T205": {
+      "name": "Biker Jaxon",
+      "x": 2176,
+      "y": 4273
+    },
+    "T206": {
+      "name": "Biker Nikolas",
+      "x": 2401,
+      "y": 3085
+    },
+    "T207": {
+      "name": "Cue Ball Zeek",
+      "x": 2446,
+      "y": 3378
+    },
+    "T208": {
+      "name": "Cue Ball Corey",
+      "x": 2399,
+      "y": 3907
+    },
+    "T209": {
+      "name": "Biker William",
+      "x": 2298,
+      "y": 4559
+    },
+    "T210": {
+      "name": "Pokémaniac Mark",
+      "x": 6354,
+      "y": 1499
+    },
+    "T211": {
+      "name": "Swimmer Richard",
+      "x": 3424,
+      "y": 5580
+    },
+    "T212": {
+      "name": "Swimmer Reece",
+      "x": 3503,
+      "y": 5598
+    },
+    "T213": {
+      "name": "Swimmer Tony",
+      "x": 3455,
+      "y": 5712
+    },
+    "T214": {
+      "name": "Swimmer David",
+      "x": 3511,
+      "y": 5791
+    },
+    "T215": {
+      "name": "Swimmer Douglas",
+      "x": 3382,
+      "y": 5841
+    },
+    "T216": {
+      "name": "Swimmer Matthew",
+      "x": 3514,
+      "y": 5919
+    },
+    "T217": {
+      "name": "Sis and Bro Lia & Luc",
+      "x": 3392,
+      "y": 6095
+    },
+    "T218": {
+      "name": "Swimmer Axle",
+      "x": 3440,
+      "y": 6191
+    },
+    "T219": {
+      "name": "Swimmer Anya",
+      "x": 3409,
+      "y": 6210
+    },
+    "T220": {
+      "name": "Swimmer Connie",
+      "x": 3457,
+      "y": 6226
+    },
+    "T221": {
+      "name": "Swimmer Alice",
+      "x": 3489,
+      "y": 6209
+    },
+    "T222": {
+      "name": "Swimmer Barry",
+      "x": 3090,
+      "y": 6177
+    },
+    "T223": {
+      "name": "Swimmer Darrin",
+      "x": 3024,
+      "y": 6303
+    },
+    "T224": {
+      "name": "Swimmer Shirley",
+      "x": 2832,
+      "y": 6238
+    },
+    "T225": {
+      "name": "Swimmer Tiffany",
+      "x": 2208,
+      "y": 6255
+    },
+    "T226": {
+      "name": "Picknicker Irene",
+      "x": 2513,
+      "y": 6332
+    },
+    "T227": {
+      "name": "Birdkeeper Roger",
+      "x": 2024,
+      "y": 6207
+    },
+    "T228": {
+      "name": "Swimmer Nora",
+      "x": 1889,
+      "y": 6191
+    },
+    "T229": {
+      "name": "Swimmer Dean",
+      "x": 1728,
+      "y": 6304
+    },
+    "T230": {
+      "name": "Picknicker Missy",
+      "x": 1600,
+      "y": 6301
+    },
+    "T231": {
+      "name": "Swimmer Melissa",
+      "x": 1471,
+      "y": 6254
+    },
+    "T232": {
+      "name": "Youngster Johnson",
+      "x": 1512,
+      "y": 5635
+    },
+    "T233": {
+      "name": "Scientist Ted",
+      "x": 1706,
+      "y": 5895
+    },
+    "T234": {
+      "name": "Burglar Arnie",
+      "x": 1431,
+      "y": 5250
+    },
+    "T235": {
+      "name": "Scientist Brayden",
+      "x": 2324,
+      "y": 5801
+    },
+    "T236": {
+      "name": "Burglar Simon",
+      "x": 2096,
+      "y": 5786
+    },
+    "T237": {
+      "name": "Scientist Ivan",
+      "x": 3132,
+      "y": 5695
+    },
+    "T238": {
+      "name": "Burglar Lewis",
+      "x": 2892,
+      "y": 5898
+    },
+    "T239": {
+      "name": "Swimmer Jerome",
+      "x": 1201,
+      "y": 5886
+    },
+    "T240": {
+      "name": "Swimmer Roland",
+      "x": 1105,
+      "y": 5729
+    },
+    "T241": {
+      "name": "Swimmer Jack",
+      "x": 1199,
+      "y": 5658
+    },
+    "T242": {
+      "name": "Fisherman Nolan",
+      "x": 1185,
+      "y": 5517
+    },
+    "T243": {
+      "name": "Fisherman Claude",
+      "x": 1135,
+      "y": 5403
+    },
+    "T244": {
+      "name": "Swimmer Spencer",
+      "x": 1111,
+      "y": 5152
+    },
+    "T245": {
+      "name": "Sis and Bro Lil & Ian",
+      "x": 1184,
+      "y": 5039
+    },
+    "T246": {
+      "name": "Fisherman Ronald",
+      "x": 1071,
+      "y": 4908
+    },
+    "T247": {
+      "name": "Fisherman Wade",
+      "x": 1216,
+      "y": 4890
+    },
+    "T248": {
+      "name": "Team Rocket Grunt",
+      "x": 3495,
+      "y": 4579
+    },
+    "T249": {
+      "name": "Team Rocket Grunt",
+      "x": 3350,
+      "y": 4621
+    },
+    "T250": {
+      "name": "Scientist Jerry",
+      "x": 3479,
+      "y": 4676
+    },
+    "T251": {
+      "name": "Scientist Connor",
+      "x": 3110,
+      "y": 4691
+    },
+    "T252": {
+      "name": "Team Rocket Grunt",
+      "x": 4039,
+      "y": 4530
+    },
+    "T253": {
+      "name": "Scientist Jose",
+      "x": 3702,
+      "y": 4595
+    },
+    "T254": {
+      "name": "Team Rocket Grunt",
+      "x": 3559,
+      "y": 4279
+    },
+    "T255": {
+      "name": "Team Rocket Grunt",
+      "x": 3190,
+      "y": 4319
+    },
+    "T256": {
+      "name": "Scientist Rodney",
+      "x": 3253,
+      "y": 4149
+    },
+    "T257": {
+      "name": "Team Rocket Grunt",
+      "x": 4198,
+      "y": 4129
+    },
+    "T258": {
+      "name": "Scientist Beau",
+      "x": 3814,
+      "y": 4104
+    },
+    "T259": {
+      "name": "Juggler Dalton",
+      "x": 4005,
+      "y": 4230
+    },
+    "T260": {
+      "name": "Team Rocket Grunt",
+      "x": 3782,
+      "y": 4358
+    },
+    "T261": {
+      "name": "Team Rocket Grunt",
+      "x": 3448,
+      "y": 3787
+    },
+    "T262": {
+      "name": "Team Rocket Grunt",
+      "x": 3397,
+      "y": 3974
+    },
+    "T263": {
+      "name": "Scientist Taylor",
+      "x": 3255,
+      "y": 3878
+    },
+    "T264": {
+      "name": "Team Rocket Grunt",
+      "x": 4023,
+      "y": 3781
+    },
+    "T265": {
+      "name": "Team Rocket Grunt",
+      "x": 3845,
+      "y": 3760
+    },
+    "T266": {
+      "name": "Team Rocket Grunt",
+      "x": 4022,
+      "y": 3943
+    },
+    "T267": {
+      "name": "Scientist Joshua",
+      "x": 3671,
+      "y": 3910
+    },
+    "T268": {
+      "name": "Rival",
+      "x": 3670,
+      "y": 3805
+    },
+    "T269": {
+      "name": "Team Rocket Grunt",
+      "x": 4085,
+      "y": 3465
+    },
+    "T270": {
+      "name": "Team Rocket Grunt",
+      "x": 3799,
+      "y": 3655
+    },
+    "T271": {
+      "name": "Scientist Parker",
+      "x": 3783,
+      "y": 3448
+    },
+    "T272": {
+      "name": "Team Rocket Grunt",
+      "x": 3879,
+      "y": 3354
+    },
+    "T273": {
+      "name": "Team Rocket Grunt",
+      "x": 3654,
+      "y": 3155
+    },
+    "T274": {
+      "name": "Scientist Ed",
+      "x": 4054,
+      "y": 3332
+    },
+    "T275": {
+      "name": "Scientist Travis",
+      "x": 3894,
+      "y": 2843
+    },
+    "T276": {
+      "name": "Team Rocket Grunt",
+      "x": 3862,
+      "y": 2955
+    },
+    "T277": {
+      "name": "Team Rocket Grunt",
+      "x": 3894,
+      "y": 2713
+    },
+    "T278": {
+      "name": "Giovanni",
+      "x": 3958,
+      "y": 2597
+    },
+    "T279": {
+      "name": "Team Rocket Grunt",
+      "x": 4118,
+      "y": 2597
+    },
+    "T280": {
+      "name": "Cool Trainer Naomi",
+      "x": 616,
+      "y": 495
+    },
+    "T281": {
+      "name": "Cool Trainer Rolando",
+      "x": 472,
+      "y": 428
+    },
+    "T282": {
+      "name": "Black Belt Daisuke",
+      "x": 1115,
+      "y": 375
+    },
+    "T283": {
+      "name": "Juggler Nelson",
+      "x": 1289,
+      "y": 455
+    },
+    "T284": {
+      "name": "Tamer Vincent",
+      "x": 1208,
+      "y": 334
+    },
+    "T285": {
+      "name": "Juggler Gregory",
+      "x": 1366,
+      "y": 277
+    },
+    "T286": {
+      "name": "Pokémaniac Dawson",
+      "x": 902,
+      "y": 261
+    },
+    "T287": {
+      "name": "Cool Trainer George",
+      "x": 1429,
+      "y": 663
+    },
+    "T288": {
+      "name": "Cool Trainer Alexa",
+      "x": 1127,
+      "y": 632
+    },
+    "T289": {
+      "name": "Cool Trainer Caroline",
+      "x": 969,
+      "y": 805
+    },
+    "T290": {
+      "name": "Cool Trainer Colby",
+      "x": 956,
+      "y": 821
+    },
+    "T291": {
+      "name": "Cool Couple Ray & Tyra",
+      "x": 1398,
+      "y": 757
+    },
+    "T292": {
+      "name": "Camper Liam",
+      "x": 706,
+      "y": 1235
+    },
+    "T293": {
+      "name": "Brock",
+      "x": 754,
+      "y": 1186
+    },
+    "T294": {
+      "name": "Swimmer Luis",
+      "x": 5024,
+      "y": 680
+    },
+    "T295": {
+      "name": "Picknicker Diana",
+      "x": 4927,
+      "y": 598
+    },
+    "T296": {
+      "name": "Misty",
+      "x": 4991,
+      "y": 582
+    },
+    "T297": {
+      "name": "Sailor Dwayne",
+      "x": 4478,
+      "y": 3873
+    },
+    "T298": {
+      "name": "Engineer Baily",
+      "x": 4381,
+      "y": 3842
+    },
+    "T299": {
+      "name": "Gentleman Tucker",
+      "x": 4461,
+      "y": 3794
+    },
+    "T300": {
+      "name": "Lt. Surge",
+      "x": 4430,
+      "y": 3697
+    },
+    "T301": {
+      "name": "Lass Kay",
+      "x": 2781,
+      "y": 2500
+    },
+    "T302": {
+      "name": "Beauty Bridget",
+      "x": 2878,
+      "y": 2483
+    },
+    "T303": {
+      "name": "Cooltrainer Mary",
+      "x": 2862,
+      "y": 2436
+    },
+    "T304": {
+      "name": "Lass Lisa",
+      "x": 2845,
+      "y": 2389
+    },
+    "T305": {
+      "name": "Picnicker Tina",
+      "x": 2893,
+      "y": 2436
+    },
+    "T306": {
+      "name": "Beauty Lori",
+      "x": 2812,
+      "y": 2389
+    },
+    "T307": {
+      "name": "Beauty Tamia",
+      "x": 2764,
+      "y": 2419
+    },
+    "T308": {
+      "name": "Erika",
+      "x": 2829,
+      "y": 2389
+    },
+    "T309": {
+      "name": "Juggler Nate",
+      "x": 2924,
+      "y": 5390
+    },
+    "T310": {
+      "name": "Juggler Kayden",
+      "x": 3083,
+      "y": 5390
+    },
+    "T311": {
+      "name": "Juggler Kirk",
+      "x": 3067,
+      "y": 5310
+    },
+    "T312": {
+      "name": "Tamer Edgar",
+      "x": 3099,
+      "y": 5198
+    },
+    "T313": {
+      "name": "Tamer Phil",
+      "x": 2956,
+      "y": 5229
+    },
+    "T314": {
+      "name": "Juggler Shawn",
+      "x": 2924,
+      "y": 5277
+    },
+    "T315": {
+      "name": "Koga",
+      "x": 3005,
+      "y": 5342
+    },
+    "T316": {
+      "name": "Psychic Cameron",
+      "x": 5166,
+      "y": 1808
+    },
+    "T317": {
+      "name": "Psychic Tyron",
+      "x": 5166,
+      "y": 1680
+    },
+    "T318": {
+      "name": "Channeler Stacy",
+      "x": 4846,
+      "y": 1680
+    },
+    "T319": {
+      "name": "Psychic Preston",
+      "x": 4846,
+      "y": 1552
+    },
+    "T320": {
+      "name": "Channeler Amanda",
+      "x": 5007,
+      "y": 1553
+    },
+    "T321": {
+      "name": "Channeler Tasha",
+      "x": 4847,
+      "y": 1809
+    },
+    "T322": {
+      "name": "Psychic Johan",
+      "x": 5167,
+      "y": 1552
+    },
+    "T323": {
+      "name": "Sabrina",
+      "x": 5007,
+      "y": 1698
+    },
+    "T324": {
+      "name": "Black Belt Hideki",
+      "x": 4956,
+      "y": 2080
+    },
+    "T325": {
+      "name": "Black Belt Hitoshi",
+      "x": 5117,
+      "y": 2081
+    },
+    "T326": {
+      "name": "Black Belt Mike",
+      "x": 4956,
+      "y": 2048
+    },
+    "T327": {
+      "name": "Black Belt Aaron",
+      "x": 5117,
+      "y": 2048
+    },
+    "T328": {
+      "name": "Black Belt Koichi",
+      "x": 5036,
+      "y": 2000
+    },
+    "T329": {
+      "name": "Burgler Quinn",
+      "x": 885,
+      "y": 6137
+    },
+    "T330": {
+      "name": "Super Nerd Erik",
+      "x": 886,
+      "y": 6025
+    },
+    "T331": {
+      "name": "Super Nerd Avery",
+      "x": 757,
+      "y": 6040
+    },
+    "T332": {
+      "name": "Burglar Ramon",
+      "x": 741,
+      "y": 6137
+    },
+    "T333": {
+      "name": "Super Nerd Derek",
+      "x": 742,
+      "y": 6249
+    },
+    "T334": {
+      "name": "Burglar Dusty",
+      "x": 549,
+      "y": 6265
+    },
+    "T335": {
+      "name": "Super Nerd Zac",
+      "x": 549,
+      "y": 6137
+    },
+    "T336": {
+      "name": "Blaine",
+      "x": 566,
+      "y": 6025
+    },
+    "T337": {
+      "name": "Tamer Cole",
+      "x": 1483,
+      "y": 3077
+    },
+    "T338": {
+      "name": "Black Belt Kiyo",
+      "x": 1498,
+      "y": 2918
+    },
+    "T339": {
+      "name": "Cooltrainer Samuel",
+      "x": 1546,
+      "y": 2870
+    },
+    "T340": {
+      "name": "Cooltrainer Yuji",
+      "x": 1642,
+      "y": 2902
+    },
+    "T341": {
+      "name": "Black Belt Atsushi",
+      "x": 1627,
+      "y": 2967
+    },
+    "T342": {
+      "name": "Tamer Jason",
+      "x": 1610,
+      "y": 2902
+    },
+    "T343": {
+      "name": "Cooltrainer Warren",
+      "x": 1658,
+      "y": 2854
+    },
+    "T344": {
+      "name": "Black Belt Takashi",
+      "x": 1610,
+      "y": 2774
+    },
+    "T345": {
+      "name": "Giovanni",
+      "x": 1482,
+      "y": 2774
+    }
+  },
+  "items": {
+    "I1": {
+      "x": 534,
+      "y": 4445
+    },
+    "I2": {
+      "x": 160,
+      "y": 4194
+    },
+    "I3": {
+      "x": 866,
+      "y": 4499
+    },
+    "I4": {
+      "x": 722,
+      "y": 3874
+    },
+    "I5": {
+      "x": 415,
+      "y": 4081
+    },
+    "I6": {
+      "x": 129,
+      "y": 3890
+    },
+    "I7": {
+      "x": 1233,
+      "y": 2479
+    },
+    "I8": {
+      "x": 1236,
+      "y": 2627
+    },
+    "I9": {
+      "x": 1052,
+      "y": 2962
+    },
+    "I10": {
+      "x": 864,
+      "y": 1009
+    },
+    "I11": {
+      "x": 1953,
+      "y": 1266
+    },
+    "I12": {
+      "x": 2577,
+      "y": 866
+    },
+    "I13": {
+      "x": 1741,
+      "y": 440
+    },
+    "I14": {
+      "x": 1880,
+      "y": 657
+    },
+    "I15": {
+      "x": 2126,
+      "y": 601
+    },
+    "I16": {
+      "x": 2389,
+      "y": 654
+    },
+    "I17": {
+      "x": 2410,
+      "y": 415
+    },
+    "I18": {
+      "x": 1758,
+      "y": 121
+    },
+    "I19": {
+      "x": 2560,
+      "y": 421
+    },
+    "I20": {
+      "x": 2877,
+      "y": 501
+    },
+    "I21": {
+      "x": 2894,
+      "y": 484
+    },
+    "I22": {
+      "x": 3117,
+      "y": 485
+    },
+    "I23": {
+      "x": 3076,
+      "y": 329
+    },
+    "I24": {
+      "x": 2788,
+      "y": 326
+    },
+    "I25": {
+      "x": 3714,
+      "y": 483
+    },
+    "I26": {
+      "x": 3614,
+      "y": 165
+    },
+    "I27": {
+      "x": 3795,
+      "y": 148
+    },
+    "I28": {
+      "x": 3860,
+      "y": 245
+    },
+    "I29": {
+      "x": 3556,
+      "y": 326
+    },
+    "I30": {
+      "x": 3283,
+      "y": 240
+    },
+    "I31": {
+      "x": 3184,
+      "y": 832
+    },
+    "I32": {
+      "x": 3570,
+      "y": 1073
+    },
+    "I33": {
+      "x": 3568,
+      "y": 885
+    },
+    "I34": {
+      "x": 4511,
+      "y": 756
+    },
+    "I35": {
+      "x": 4593,
+      "y": 69
+    },
+    "I36": {
+      "x": 4722,
+      "y": 64
+    },
+    "I37": {
+      "x": 5026,
+      "y": 33
+    },
+    "I38": {
+      "x": 5233,
+      "y": 33
+    },
+    "I39": {
+      "x": 5330,
+      "y": 130
+    },
+    "I40": {
+      "x": 5443,
+      "y": 48
+    },
+    "I41": {
+      "x": 5730,
+      "y": 94
+    },
+    "I42": {
+      "x": 5012,
+      "y": 2393
+    },
+    "I43": {
+      "x": 4977,
+      "y": 2540
+    },
+    "I44": {
+      "x": 4953,
+      "y": 2682
+    },
+    "I45": {
+      "x": 5015,
+      "y": 2782
+    },
+    "I46": {
+      "x": 4977,
+      "y": 2922
+    },
+    "I47": {
+      "x": 5029,
+      "y": 3152
+    },
+    "I48": {
+      "x": 4967,
+      "y": 3216
+    },
+    "I49": {
+      "x": 4495,
+      "y": 2641
+    },
+    "I50": {
+      "x": 4722,
+      "y": 2641
+    },
+    "I51": {
+      "x": 4448,
+      "y": 3380
+    },
+    "I52": {
+      "x": 5204,
+      "y": 3409
+    },
+    "I53": {
+      "x": 6000,
+      "y": 3568
+    },
+    "I54": {
+      "x": 5921,
+      "y": 3442
+    },
+    "I55": {
+      "x": 5666,
+      "y": 3554
+    },
+    "I56": {
+      "x": 5138,
+      "y": 4224
+    },
+    "I57": {
+      "x": 4962,
+      "y": 4216
+    },
+    "I58": {
+      "x": 4962,
+      "y": 4248
+    },
+    "I59": {
+      "x": 4962,
+      "y": 4281
+    },
+    "I60": {
+      "x": 4750,
+      "y": 4303
+    },
+    "I61": {
+      "x": 5823,
+      "y": 4247
+    },
+    "I62": {
+      "x": 5752,
+      "y": 4098
+    },
+    "I63": {
+      "x": 5623,
+      "y": 4122
+    },
+    "I64": {
+      "x": 5571,
+      "y": 4082
+    },
+    "I65": {
+      "x": 5155,
+      "y": 3732
+    },
+    "I66": {
+      "x": 5269,
+      "y": 3740
+    },
+    "I67": {
+      "x": 5236,
+      "y": 913
+    },
+    "I68": {
+      "x": 5182,
+      "y": 1075
+    },
+    "I69": {
+      "x": 5762,
+      "y": 835
+    },
+    "I70": {
+      "x": 5998,
+      "y": 831
+    },
+    "I71": {
+      "x": 6031,
+      "y": 1075
+    },
+    "I72": {
+      "x": 6242,
+      "y": 1218
+    },
+    "I73": {
+      "x": 6418,
+      "y": 1267
+    },
+    "I74": {
+      "x": 6305,
+      "y": 1107
+    },
+    "I75": {
+      "x": 6631,
+      "y": 232
+    },
+    "I76": {
+      "x": 6388,
+      "y": 508
+    },
+    "I77": {
+      "x": 6565,
+      "y": 505
+    },
+    "I78": {
+      "x": 6847,
+      "y": 749
+    },
+    "I79": {
+      "x": 6958,
+      "y": 186
+    },
+    "I80": {
+      "x": 6464,
+      "y": 1717
+    },
+    "I81": {
+      "x": 5664,
+      "y": 2323
+    },
+    "I82": {
+      "x": 5665,
+      "y": 2242
+    },
+    "I83": {
+      "x": 5602,
+      "y": 2259
+    },
+    "I84": {
+      "x": 4048,
+      "y": 1858
+    },
+    "I85": {
+      "x": 3930,
+      "y": 1889
+    },
+    "I86": {
+      "x": 3822,
+      "y": 1840
+    },
+    "I87": {
+      "x": 3668,
+      "y": 1849
+    },
+    "I88": {
+      "x": 3437,
+      "y": 1866
+    },
+    "I89": {
+      "x": 3214,
+      "y": 1890
+    },
+    "I90": {
+      "x": 3052,
+      "y": 1850
+    },
+    "I91": {
+      "x": 2960,
+      "y": 1970
+    },
+    "I92": {
+      "x": 3762,
+      "y": 2242
+    },
+    "I93": {
+      "x": 4098,
+      "y": 2323
+    },
+    "I94": {
+      "x": 2582,
+      "y": 2837
+    },
+    "I95": {
+      "x": 2519,
+      "y": 2933
+    },
+    "I96": {
+      "x": 2760,
+      "y": 2854
+    },
+    "I97": {
+      "x": 2751,
+      "y": 3193
+    },
+    "I98": {
+      "x": 2543,
+      "y": 3224
+    },
+    "I99": {
+      "x": 2591,
+      "y": 3255
+    },
+    "I100": {
+      "x": 2510,
+      "y": 3370
+    },
+    "I101": {
+      "x": 2990,
+      "y": 2628
+    },
+    "I102": {
+      "x": 3277,
+      "y": 2802
+    },
+    "I103": {
+      "x": 3165,
+      "y": 2772
+    },
+    "I104": {
+      "x": 3197,
+      "y": 2963
+    },
+    "I105": {
+      "x": 3127,
+      "y": 3408
+    },
+    "I106": {
+      "x": 3095,
+      "y": 3264
+    },
+    "I107": {
+      "x": 3048,
+      "y": 3132
+    },
+    "I108": {
+      "x": 3288,
+      "y": 3132
+    },
+    "I109": {
+      "x": 3384,
+      "y": 3132
+    },
+    "I110": {
+      "x": 6729,
+      "y": 2457
+    },
+    "I111": {
+      "x": 6712,
+      "y": 2314
+    },
+    "I112": {
+      "x": 6648,
+      "y": 2312
+    },
+    "I113": {
+      "x": 6697,
+      "y": 2394
+    },
+    "I114": {
+      "x": 6695,
+      "y": 1997
+    },
+    "I115": {
+      "x": 6615,
+      "y": 2106
+    },
+    "I116": {
+      "x": 6632,
+      "y": 1895
+    },
+    "I117": {
+      "x": 6758,
+      "y": 1800
+    },
+    "I118": {
+      "x": 6600,
+      "y": 1801
+    },
+    "I119": {
+      "x": 6433,
+      "y": 2980
+    },
+    "I120": {
+      "x": 6434,
+      "y": 3319
+    },
+    "I121": {
+      "x": 6290,
+      "y": 4021
+    },
+    "I122": {
+      "x": 6291,
+      "y": 4259
+    },
+    "I123": {
+      "x": 5746,
+      "y": 4548
+    },
+    "I124": {
+      "x": 5299,
+      "y": 5171
+    },
+    "I125": {
+      "x": 5138,
+      "y": 4643
+    },
+    "I126": {
+      "x": 4163,
+      "y": 5061
+    },
+    "I127": {
+      "x": 3602,
+      "y": 5221
+    },
+    "I128": {
+      "x": 6242,
+      "y": 5764
+    },
+    "I129": {
+      "x": 6297,
+      "y": 5764
+    },
+    "I130": {
+      "x": 7306,
+      "y": 5583
+    },
+    "I131": {
+      "x": 7228,
+      "y": 5599
+    },
+    "I132": {
+      "x": 6941,
+      "y": 5500
+    },
+    "I133": {
+      "x": 7321,
+      "y": 5552
+    },
+    "I134": {
+      "x": 6268,
+      "y": 5132
+    },
+    "I135": {
+      "x": 6256,
+      "y": 5010
+    },
+    "I136": {
+      "x": 6334,
+      "y": 4942
+    },
+    "I137": {
+      "x": 5485,
+      "y": 5561
+    },
+    "I138": {
+      "x": 5469,
+      "y": 5715
+    },
+    "I139": {
+      "x": 5295,
+      "y": 5765
+    },
+    "I140": {
+      "x": 5309,
+      "y": 5546
+    },
+    "I141": {
+      "x": 5251,
+      "y": 5506
+    },
+    "I142": {
+      "x": 2337,
+      "y": 4912
+    },
+    "I143": {
+      "x": 2177,
+      "y": 4404
+    },
+    "I144": {
+      "x": 2402,
+      "y": 3730
+    },
+    "I145": {
+      "x": 2178,
+      "y": 3491
+    },
+    "I146": {
+      "x": 2270,
+      "y": 3252
+    },
+    "I147": {
+      "x": 6339,
+      "y": 1447
+    },
+    "I148": {
+      "x": 5432,
+      "y": 1680
+    },
+    "I149": {
+      "x": 5738,
+      "y": 1598
+    },
+    "I150": {
+      "x": 6057,
+      "y": 1838
+    },
+    "I151": {
+      "x": 5962,
+      "y": 1599
+    },
+    "I152": {
+      "x": 6043,
+      "y": 1312
+    },
+    "I153": {
+      "x": 5787,
+      "y": 1505
+    },
+    "I154": {
+      "x": 5449,
+      "y": 1442
+    },
+    "I155": {
+      "x": 3840,
+      "y": 5760
+    },
+    "I156": {
+      "x": 4547,
+      "y": 5909
+    },
+    "I157": {
+      "x": 4624,
+      "y": 5839
+    },
+    "I158": {
+      "x": 3934,
+      "y": 6246
+    },
+    "I159": {
+      "x": 4347,
+      "y": 6199
+    },
+    "I160": {
+      "x": 5230,
+      "y": 6326
+    },
+    "I161": {
+      "x": 5084,
+      "y": 6151
+    },
+    "I162": {
+      "x": 1711,
+      "y": 6177
+    },
+    "I163": {
+      "x": 1385,
+      "y": 5852
+    },
+    "I164": {
+      "x": 1706,
+      "y": 5613
+    },
+    "I165": {
+      "x": 1780,
+      "y": 5752
+    },
+    "I166": {
+      "x": 1813,
+      "y": 6029
+    },
+    "I167": {
+      "x": 1647,
+      "y": 5270
+    },
+    "I168": {
+      "x": 1923,
+      "y": 5017
+    },
+    "I169": {
+      "x": 1915,
+      "y": 5157
+    },
+    "I170": {
+      "x": 2119,
+      "y": 5915
+    },
+    "I171": {
+      "x": 2489,
+      "y": 5696
+    },
+    "I172": {
+      "x": 2550,
+      "y": 5807
+    },
+    "I173": {
+      "x": 2622,
+      "y": 5966
+    },
+    "I174": {
+      "x": 3147,
+      "y": 5576
+    },
+    "I175": {
+      "x": 2949,
+      "y": 5567
+    },
+    "I176": {
+      "x": 2670,
+      "y": 5619
+    },
+    "I177": {
+      "x": 2678,
+      "y": 5818
+    },
+    "I178": {
+      "x": 1236,
+      "y": 5156
+    },
+    "I179": {
+      "x": 3207,
+      "y": 4734
+    },
+    "I180": {
+      "x": 4183,
+      "y": 4686
+    },
+    "I181": {
+      "x": 3766,
+      "y": 4555
+    },
+    "I182": {
+      "x": 3590,
+      "y": 4351
+    },
+    "I183": {
+      "x": 3511,
+      "y": 4320
+    },
+    "I184": {
+      "x": 3063,
+      "y": 4236
+    },
+    "I185": {
+      "x": 3080,
+      "y": 4205
+    },
+    "I186": {
+      "x": 3095,
+      "y": 4222
+    },
+    "I187": {
+      "x": 4151,
+      "y": 4173
+    },
+    "I188": {
+      "x": 3848,
+      "y": 4287
+    },
+    "I189": {
+      "x": 3703,
+      "y": 4173
+    },
+    "I190": {
+      "x": 4006,
+      "y": 4366
+    },
+    "I191": {
+      "x": 3654,
+      "y": 4318
+    },
+    "I192": {
+      "x": 3127,
+      "y": 3839
+    },
+    "I193": {
+      "x": 3143,
+      "y": 3933
+    },
+    "I194": {
+      "x": 3128,
+      "y": 3981
+    },
+    "I195": {
+      "x": 4118,
+      "y": 3884
+    },
+    "I196": {
+      "x": 3991,
+      "y": 3886
+    },
+    "I197": {
+      "x": 3640,
+      "y": 3899
+    },
+    "I198": {
+      "x": 4103,
+      "y": 3552
+    },
+    "I199": {
+      "x": 4023,
+      "y": 3519
+    },
+    "I200": {
+      "x": 3815,
+      "y": 3296
+    },
+    "I201": {
+      "x": 3719,
+      "y": 3200
+    },
+    "I202": {
+      "x": 4007,
+      "y": 2900
+    },
+    "I203": {
+      "x": 3944,
+      "y": 2994
+    },
+    "I204": {
+      "x": 3912,
+      "y": 3026
+    },
+    "I205": {
+      "x": 3895,
+      "y": 2994
+    },
+    "I206": {
+      "x": 4022,
+      "y": 2705
+    },
+    "I207": {
+      "x": 4119,
+      "y": 2701
+    },
+    "I208": {
+      "x": 4417,
+      "y": 2035
+    },
+    "I209": {
+      "x": 50,
+      "y": 2529
+    },
+    "I210": {
+      "x": 176,
+      "y": 2100
+    },
+    "I211": {
+      "x": 320,
+      "y": 1635
+    },
+    "I212": {
+      "x": 162,
+      "y": 1554
+    },
+    "I213": {
+      "x": 304,
+      "y": 1154
+    },
+    "I214": {
+      "x": 34,
+      "y": 947
+    },
+    "I215": {
+      "x": 48,
+      "y": 770
+    },
+    "I216": {
+      "x": 146,
+      "y": 610
+    },
+    "I217": {
+      "x": 585,
+      "y": 594
+    },
+    "I218": {
+      "x": 584,
+      "y": 451
+    },
+    "I219": {
+      "x": 617,
+      "y": 418
+    },
+    "I220": {
+      "x": 647,
+      "y": 417
+    },
+    "I221": {
+      "x": 1015,
+      "y": 413
+    },
+    "I222": {
+      "x": 1058,
+      "y": 293
+    },
+    "I223": {
+      "x": 1191,
+      "y": 417
+    },
+    "I224": {
+      "x": 1433,
+      "y": 318
+    },
+    "I225": {
+      "x": 982,
+      "y": 700
+    },
+    "I226": {
+      "x": 1400,
+      "y": 668
+    }
+  }
+}

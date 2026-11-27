@@ -22,7 +22,7 @@ test('the existing start command opens the local app instead of the multiplayer 
 				if (match) { clearTimeout(timer); resolve(match[0]); }
 			});
 		});
-		assert.match(await (await fetch(origin)).text(), /Battle trainer AI/);
+		assert.match(await (await fetch(origin)).text(), /Next encounter/);
 		assert.equal((await fetch(`${origin}/api/data`)).status, 200);
 	} finally { child.kill(); }
 });
@@ -54,7 +54,7 @@ test('trainer and player finish full singles battles, including forced switches'
 });
 
 test('local HTTP interface validates teams/actions and serves only the local app', async () => {
-	const server = createServer();
+	const server = createServer({ saveFile: false });
 	await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
 	const origin = `http://127.0.0.1:${server.address().port}`;
 	const post = (route, body, headers = {}) => fetch(`${origin}/api/${route}`, {
@@ -92,7 +92,7 @@ test('local HTTP interface validates teams/actions and serves only the local app
 });
 
 
-test('custom opponents accept independent team size and levels with opponent total stats', () => {
+test('custom opponents accept independent team size and levels with opponent BST only', () => {
  const b = createBattle(structuredClone(BOT_TEAM.slice(0, 1)), [{ species: 'Bulbasaur', level: 5 }, { species: 'Swampert', level: 20 }]);
  try {
   assert.equal(b.p2.pokemon.length, 2);
@@ -100,7 +100,8 @@ test('custom opponents accept independent team size and levels with opponent tot
   assert.ok(b.p2.pokemon.every(p => p.moveSlots.length > 0));
   const state = snapshot(b);
   assert.equal(state.opponentTeam.length, 2);
-  assert.equal(state.opponent[0].stats.hp, state.opponent[0].maxhp);
+  assert.equal(state.opponent[0].stats, undefined);
+		assert.ok(state.opponent[0].bst > 0);
   b.p2.pokemon[1].fainted = true;
   assert.equal(snapshot(b).opponentTeam[1].fainted, true);
  } finally { b.destroy(); }
