@@ -1,0 +1,2435 @@
+{
+  "schemaVersion": 1,
+  "instructions": "mandatory:true requires a win before leaving the area. blockedItems takes I1, I2, etc. IDs; blockedTrainers takes T1, T2, etc. IDs; blockedConnections takes the portal/connection IDs displayed on the map. Empty lists remove locks. Official gym clear rules always apply. Restart the server and start a new run after editing.",
+  "trainers": {
+    "celadon-rocket-grunt": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Rocket Hideout:0:a"]
+    },
+    "T1": {
+      "name": "Bug Catcher Rick",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T2": {
+      "name": "Bug Catcher Doug",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T3": {
+      "name": "Bug Catcher Anthony",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T4": {
+      "name": "Bug Catcher Charlie",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T5": {
+      "name": "Bug Catcher Sammy",
+      "mandatory": false,
+      "blockedItems": ["I6"],
+      "blockedTrainers": [],
+      "blockedConnections": ["Viridian Forest:1:a"]
+    },
+    "T8": {
+      "name": "Lass Janice",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T9": {
+      "name": "Bug Catcher Colton",
+      "mandatory": false,
+      "blockedItems": ["I11"],
+      "blockedTrainers": ["T10", "T11", "T12", "T13", "T14", "T15"],
+      "blockedConnections": ["Mt. Moon:0:a"]
+    },
+    "T10": {
+      "name": "Youngster Ben",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T11": {
+      "name": "Bug Catcher Greg",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T12", "T14", "T15"],
+      "blockedConnections": ["Mt. Moon:0:a"]
+    },
+    "T12": {
+      "name": "Lass Sally",
+      "mandatory": false,
+      "blockedItems": ["I12"],
+      "blockedTrainers": ["T14", "T15"],
+      "blockedConnections": ["Mt. Moon:0:a"]
+    },
+    "T13": {
+      "name": "Youngster Calvin",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T14": {
+      "name": "Bug Catcher James",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T15"],
+      "blockedConnections": ["Mt. Moon:0:a"]
+    },
+    "T15": {
+      "name": "Lass Robin",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T16": {
+      "name": "Bug Catcher Kent",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T17": {
+      "name": "Lass Iris",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T18": {
+      "name": "Super Nerd Jovan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T19": {
+      "name": "Bug Catcher Robby",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T20": {
+      "name": "Lass Miriam",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T21": {
+      "name": "Youngster Josh",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T22": {
+      "name": "Hiker Marcos",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T23": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": ["I25"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T24": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T25": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T26": {
+      "name": "Team Rocket Grunt",
+      "mandatory": true,
+      "blockedItems": ["I29"],
+      "blockedTrainers": ["T27"],
+      "blockedConnections": ["Mt. Moon:7:a"]
+    },
+    "T27": {
+      "name": "Super Nerd Miguel",
+      "mandatory": true,
+      "blockedItems": ["I30"],
+      "blockedTrainers": [],
+      "blockedConnections": ["Mt. Moon:7:a"]
+    },
+    "T292": {
+      "name": "Camper Liam",
+      "mandatory": true,
+      "blockedItems": [],
+      "blockedTrainers": ["T293"],
+      "blockedConnections": []
+    },
+    "T293": {
+      "name": "Brock",
+      "mandatory": true,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": [
+        "pewter-route3"
+      ]
+    },
+    "T6": {
+      "name": "Rival (First)",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Pewter Gym:0:a"]
+    },
+    "T7": {
+      "name": "Rival (Second)",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["route22-route23"]
+    },
+    "T28": {
+      "name": "Lass Crissy",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T29": {
+      "name": "Rival 3",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Cerulean Gym:0:a", "cerulean-route5", "cerulean-route24"]
+    },
+    "T30": {
+      "name": "Bug Catcher Cale",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T31"],
+      "blockedConnections": []
+    },
+    "T31": {
+      "name": "Lass Ali",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T32"],
+      "blockedConnections": []
+    },
+    "T32": {
+      "name": "Youngster Timmy",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T33"],
+      "blockedConnections": []
+    },
+    "T33": {
+      "name": "Lass Reli",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T34"],
+      "blockedConnections": []
+    },
+    "T34": {
+      "name": "Camper Ethan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T35"],
+      "blockedConnections": []
+    },
+    "T35": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": ["I35", "I36"],
+      "blockedTrainers": ["T36"],
+      "blockedConnections": ["route24-route25"]
+    },
+    "T36": {
+      "name": "Camper Shane",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T37": {
+      "name": "Hiker Franklin",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T38": {
+      "name": "Hiker Wayne",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T39": {
+      "name": "Youngster Joey",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T40": {
+      "name": "Youngster Dan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T41": {
+      "name": "Picknicker Kelsey",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T42", "T43", "T44", "T45"],
+      "blockedConnections": ["Cerulean Gym:0:a"]
+    },
+    "T42": {
+      "name": "Hiker Nob",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T43": {
+      "name": "Camper Flint",
+      "mandatory": false,
+      "blockedItems": ["I38", "I40"],
+      "blockedTrainers": ["T44", "T45"],
+      "blockedConnections": ["Cerulean Gym:0:a"]
+    },
+    "T44": {
+      "name": "Youngster Chad",
+      "mandatory": false,
+      "blockedItems": ["I39"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T45": {
+      "name": "Lass Haley",
+      "mandatory": false,
+      "blockedItems": ["I41"],
+      "blockedTrainers": [],
+      "blockedConnections": ["Cerulean Gym:0:a"]
+    },
+    "T46": {
+      "name": "Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Vertical Underground Pass:0:a"]
+    },
+    "T47": {
+      "name": "Bug Catcher Keigo",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T48": {
+      "name": "Camper Ricky",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T49": {
+      "name": "Picknicker Nancy",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T50": {
+      "name": "Bug Catcher Elijah",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T51": {
+      "name": "Picknicker Isabelle",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T52": {
+      "name": "Camper Jeff",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["route6-vermilion"]
+    },
+    "T53": {
+      "name": "Youngster Eddie",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T54": {
+      "name": "Gamer Hugo",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T55": {
+      "name": "Youngster Dave",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T56": {
+      "name": "Youngster Dillon",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T57": {
+      "name": "Engineer Bernie",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T58": {
+      "name": "Gamer Jasper",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T59": {
+      "name": "Gamer Darian",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T60": {
+      "name": "Engineer Braxton",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T61": {
+      "name": "Youngster Yasu",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T62": {
+      "name": "Gamer Dirk",
+      "mandatory": false,
+      "blockedItems": ["I53"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T63": {
+      "name": "Gentleman Thomas",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T64": {
+      "name": "Gentleman Arthur",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T65": {
+      "name": "Youngster Tyler",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T66": {
+      "name": "Lass Ann",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T67": {
+      "name": "Sailor Duncan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T68": {
+      "name": "Sailor Leonard",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T69": {
+      "name": "Sailor Dylan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T70": {
+      "name": "Sailor Huey",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T71": {
+      "name": "Sailor Phillip",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T72": {
+      "name": "Fisherman Barny",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T73": {
+      "name": "Sailor Edmond",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T74": {
+      "name": "Sailor Trevor",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T75": {
+      "name": "Fisherman Dale",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T76"],
+      "blockedConnections": []
+    },
+    "T76": {
+      "name": "Gentleman Brooks",
+      "mandatory": false,
+      "blockedItems": ["I65"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T77": {
+      "name": "Lass Dawn",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T78": {
+      "name": "Gentleman Lamar",
+      "mandatory": false,
+      "blockedItems": ["I66"],
+      "blockedTrainers": ["T77"],
+      "blockedConnections": []
+    },
+    "T79": {
+      "name": "Rival S.S.Anne",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Vermillion Gym:0:a", "S.S. Anne:0:b"]
+    },
+    "T80": {
+      "name": "Picknicker Alicia",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T81", "T82", "T83", "T84", "T85", "T86", "T87", "T88"],
+      "blockedConnections": ["route9-route10north"]
+    },
+    "T81": {
+      "name": "Hiker Jeremy",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T82": {
+      "name": "Camper Chris",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T83": {
+      "name": "Bug Catcher Brent",
+      "mandatory": false,
+      "blockedItems": ["I67"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T84": {
+      "name": "Bug Catcher Conner",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T85", "T86"],
+      "blockedConnections": ["route9-route10north"]
+    },
+    "T85": {
+      "name": "Hiker Brice",
+      "mandatory": false,
+      "blockedItems": ["I69"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T86": {
+      "name": "Picknicker Caitlin",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T87": {
+      "name": "Camper Drew",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T88": {
+      "name": "Hiker Alan",
+      "mandatory": false,
+      "blockedItems": ["I71"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T89": {
+      "name": "Picknicker Heidi",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T90": {
+      "name": "Pokemaniac Ashton",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T97"],
+      "blockedConnections": ["Rock Tunnel:1:a","Rock Tunnel:1:b"]
+    },
+    "T91": {
+      "name": "Hiker Lenny",
+      "mandatory": false,
+      "blockedItems": ["I76"],
+      "blockedTrainers": ["T93","T102"],
+      "blockedConnections": ["Rock Tunnel:3:a", "Rock Tunnel:3:b"]
+    },
+    "T92": {
+      "name": "Hiker Oliver",
+      "mandatory": false,
+      "blockedItems": ["I76"],
+      "blockedTrainers": ["T93", "T102"],
+      "blockedConnections": ["Rock Tunnel:3:a", "Rock Tunnel:3:b"]
+    },
+    "T93": {
+      "name": "Hiker Lucas",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T94": {
+      "name": "Picknicker Leah",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T95": {
+      "name": "Picknicker Ariana",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T96": {
+      "name": "Picknicker Dana",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Rock Tunnel:5:a"]
+    },
+    "T97": {
+      "name": "Pokemaniac Winston",
+      "mandatory": false,
+      "blockedItems": ["I78"],
+      "blockedTrainers": ["T98"],
+      "blockedConnections": []
+    },
+    "T98": {
+      "name": "Picknicker Martha",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T99", "T100", "T101"],
+      "blockedConnections": []
+    },
+    "T99": {
+      "name": "Pokemaniac Steve",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T100": {
+      "name": "Hiker Allen",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T91", "T92"],
+      "blockedConnections": ["Rock Tunnel:2:a"]
+    },
+    "T101": {
+      "name": "Hiker Eric",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T91", "T92"],
+      "blockedConnections": ["Rock Tunnel:2:a"]
+    },
+    "T102": {
+      "name": "Picknicker Sofia",
+      "mandatory": false,
+      "blockedItems": ["I79"],
+      "blockedTrainers": ["T103"],
+      "blockedConnections": []
+    },
+    "T103": {
+      "name": "Hiker Dudley",
+      "mandatory": false,
+      "blockedItems": ["I77"],
+      "blockedTrainers": ["T104", "T94", "T95", "T96"],
+      "blockedConnections": ["Rock Tunnel:4:a", "Rock Tunnel:4:b"]
+    },
+    "T104": {
+      "name": "Pokemaniac Cooper",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T105": {
+      "name": "Picknicker Carol",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T106": {
+      "name": "Hiker Clark",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T107": {
+      "name": "Hiker Trent",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T108": {
+      "name": "Pokemaniac Herman",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T109": {
+      "name": "Lass Julia",
+      "mandatory": false,
+      "blockedItems": ["I81", "I82", "I83"],
+      "blockedTrainers": ["T110"],
+      "blockedConnections": []
+    },
+    "T110": {
+      "name": "Gamer Rich",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T111", "T112", "T113", "T114", "T115", "T116", "T117", "T118", "T119", "T120"],
+      "blockedConnections": ["Horizontal Underground Pass:0:a"]
+    },
+    "T111": {
+      "name": "Super Nerd Glenn",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T112": {
+      "name": "Twins Eli & Anne",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T113": {
+      "name": "Lass Paige",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T114": {
+      "name": "Super Nerd Leslie",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T115": {
+      "name": "Lass Andrea",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T116": {
+      "name": "Lass Megan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T117": {
+      "name": "Biker Jaren",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T118": {
+      "name": "Biker Ricardo",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T119": {
+      "name": "Gamer Stan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T120": {
+      "name": "Super Nerd Aidan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T121": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T122": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T123": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T124": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T125": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T126": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T127": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T128": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T129": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": ["I105"],
+      "blockedTrainers": ["T130", "T131", "T132"],
+      "blockedConnections": []
+    },
+    "T130": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": ["I108", "I109"],
+      "blockedTrainers": ["T132"],
+      "blockedConnections": []
+    },
+    "T131": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": ["I108", "I109"],
+      "blockedTrainers": ["T132"],
+      "blockedConnections": []
+    },
+    "T132": {
+      "name": "Giovanni",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Rocket Hideout:0:b", "tower6-tower7"]
+    },
+    "T133": {
+      "name": "Rival pokemon tower",
+      "mandatory": true,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Pokemon Tower:0:b", "lavender-route8", "lavender-route12", "tower2-tower3"]
+    },
+    "T134": {
+      "name": "Channeler Carly",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T135": {
+      "name": "Channeler Patricia",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T136": {
+      "name": "Channeler Hope",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T137": {
+      "name": "Channeler Laurel",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T138": {
+      "name": "Channeler Jody",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T139": {
+      "name": "Channeler Paula",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T140": {
+      "name": "Channeler Tammy",
+      "mandatory": false,
+      "blockedItems": ["I114"],
+      "blockedTrainers": ["T143"],
+      "blockedConnections": ["tower5-tower6"]
+    },
+    "T141": {
+      "name": "Channeler Karina",
+      "mandatory": false,
+      "blockedItems": ["I114"],
+      "blockedTrainers": [],
+      "blockedConnections": ["tower5-tower6"]
+    },
+    "T142": {
+      "name": "Channeler Janae",
+      "mandatory": false,
+      "blockedItems": ["I115"],
+      "blockedTrainers": [],
+      "blockedConnections": ["tower5-tower6"]
+    },
+    "T143": {
+      "name": "Channeler Ruth",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T144": {
+      "name": "Channeler Angelica",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T145": {
+      "name": "Channeler Jennifer",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T146"],
+      "blockedConnections": []
+    },
+    "T146": {
+      "name": "Channeler Emilia",
+      "mandatory": false,
+      "blockedItems": ["I118"],
+      "blockedTrainers": [],
+      "blockedConnections": ["tower6-tower7"]
+    },
+    "T147": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T148"],
+      "blockedConnections": []
+    },
+    "T148": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T149"],
+      "blockedConnections": []
+    },
+    "T149": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["lavender-route12", "celadon-route16"]
+    },
+    "T150": {
+      "name": "Fisherman Ned",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T151": {
+      "name": "Fisherman Chip",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T152"],
+      "blockedConnections": []
+    },
+    "T152": {
+      "name": "Fisherman Hank",
+      "mandatory": false,
+      "blockedItems": ["I120", "I122"],
+      "blockedTrainers": [],
+      "blockedConnections": ["route12-route13"]
+    },
+    "T153": {
+      "name": "Fisherman Elliot",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T154": {
+      "name": "Young Couple Gia & Jes",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T155": {
+      "name": "Rocker Luca",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T156": {
+      "name": "Camper Justin",
+      "mandatory": false,
+      "blockedItems": ["I121"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T157": {
+      "name": "Fisherman Andrew",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T158": {
+      "name": "Picknicker Alma",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T159": {
+      "name": "Birdkeeper Sebastian",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T160"],
+      "blockedConnections": []
+    },
+    "T160": {
+      "name": "Picknicker Susie",
+      "mandatory": false,
+      "blockedItems": ["I160"],
+      "blockedTrainers": [],
+      "blockedConnections": ["route13-route14"]
+    },
+    "T161": {
+      "name": "Beauty Lola",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T162": {
+      "name": "Beauty Sheila",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T163": {
+      "name": "Picknicker Valerie",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T164": {
+      "name": "Picknicker Gwen",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T165": {
+      "name": "Birdkeeper Robert",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T166": {
+      "name": "Birdkeeper Perry",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T167": {
+      "name": "Biker Jared",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T168": {
+      "name": "Birdkeeper Carter",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T169": {
+      "name": "Birdkeeper Mitch",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T170": {
+      "name": "Birdkeeper Beck",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T171": {
+      "name": "Birdkeeper Marlon",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T172": {
+      "name": "Birdkeeper Donald",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T173": {
+      "name": "Birdkeeper Benny",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T174": {
+      "name": "Twins Kiri & Jan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T175": {
+      "name": "Biker Gerald",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T176"],
+      "blockedConnections": []
+    },
+    "T176": {
+      "name": "Biker Malik",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T177", "T178"],
+      "blockedConnections": []
+    },
+    "T177": {
+      "name": "Biker Isaac",
+      "mandatory": false,
+      "blockedItems": ["I125"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T178": {
+      "name": "Biker Lukas",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T179": {
+      "name": "Picknicker Becky",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T180": {
+      "name": "Crush Kin Ron & Mya",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T181": {
+      "name": "Picknicker Celia",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T182": {
+      "name": "Biker Ernest",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T183": {
+      "name": "Biker Alex",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T184": {
+      "name": "Beauty Grace",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T185": {
+      "name": "Beauty Olivia",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T186": {
+      "name": "Picknicker Kindra",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T187": {
+      "name": "Birdkeeper Chester",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T188": {
+      "name": "Birdkeeper Edwin",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T189": {
+      "name": "Picknicker Yazmin",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T190": {
+      "name": "Birdkeeper Jacob",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T191": {
+      "name": "Birdkeeper Ramiro",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T192": {
+      "name": "Birdkeeper Wilton",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T193": {
+      "name": "Young Couple Lea & Jed",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T194": {
+      "name": "Cue Ball Camron",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T195": {
+      "name": "Biker Ruben",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T196": {
+      "name": "Biker Hideo",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T197": {
+      "name": "Cue Ball Luke",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T198": {
+      "name": "Cue Ball Koji",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T199": {
+      "name": "Biker Lao",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T200": {
+      "name": "Biker Virgil",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T201": {
+      "name": "Cue Ball Isaiah",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T202": {
+      "name": "Cue Ball Raul",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T203": {
+      "name": "Biker Billy",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T204": {
+      "name": "Cue Ball Jamal",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T205": {
+      "name": "Biker Jaxon",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T206": {
+      "name": "Biker Nikolas",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T207": {
+      "name": "Cue Ball Zeek",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T208": {
+      "name": "Cue Ball Corey",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T209": {
+      "name": "Biker William",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T210": {
+      "name": "Pok\u00e9maniac Mark",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T211": {
+      "name": "Swimmer Richard",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T212": {
+      "name": "Swimmer Reece",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T213": {
+      "name": "Swimmer Tony",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T214": {
+      "name": "Swimmer David",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T215": {
+      "name": "Swimmer Douglas",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T216": {
+      "name": "Swimmer Matthew",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T217": {
+      "name": "Sis and Bro Lia & Luc",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T218": {
+      "name": "Swimmer Axle",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T219": {
+      "name": "Swimmer Anya",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T220": {
+      "name": "Swimmer Connie",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T221": {
+      "name": "Swimmer Alice",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T222": {
+      "name": "Swimmer Barry",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T223": {
+      "name": "Swimmer Darrin",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T224": {
+      "name": "Swimmer Shirley",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T225": {
+      "name": "Swimmer Tiffany",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T226": {
+      "name": "Picknicker Irene",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T227": {
+      "name": "Birdkeeper Roger",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T228": {
+      "name": "Swimmer Nora",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T229": {
+      "name": "Swimmer Dean",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T230": {
+      "name": "Picknicker Missy",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T231": {
+      "name": "Swimmer Melissa",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T232": {
+      "name": "Youngster Johnson",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T233": {
+      "name": "Scientist Ted",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Pokemon Mansion:6:a"]
+    },
+    "T234": {
+      "name": "Burglar Arnie",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T235": {
+      "name": "Scientist Brayden",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T236": {
+      "name": "Burglar Simon",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T237": {
+      "name": "Scientist Ivan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Cinnabar Gym:0:a", "Pokemon Mansion:0:b"]
+    },
+    "T238": {
+      "name": "Burglar Lewis",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Cinnabar Gym:0:a", "Pokemon Mansion:0:b"]
+    },
+    "T239": {
+      "name": "Swimmer Jerome",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T240": {
+      "name": "Swimmer Roland",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T241": {
+      "name": "Swimmer Jack",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T242": {
+      "name": "Fisherman Nolan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T243": {
+      "name": "Fisherman Claude",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T244": {
+      "name": "Swimmer Spencer",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T245": {
+      "name": "Sis and Bro Lil & Ian",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T246": {
+      "name": "Fisherman Ronald",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T247": {
+      "name": "Fisherman Wade",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T248": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T249": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T250": {
+      "name": "Scientist Jerry",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T251": {
+      "name": "Scientist Connor",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T252": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T253": {
+      "name": "Scientist Jose",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T254": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T255": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T256": {
+      "name": "Scientist Rodney",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T257": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T258": {
+      "name": "Scientist Beau",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T259": {
+      "name": "Juggler Dalton",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T260": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T261": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T262": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T263": {
+      "name": "Scientist Taylor",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T264": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T265": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T266": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": ["I197"],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T267": {
+      "name": "Scientist Joshua",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T268": {
+      "name": "Rival",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T277"],
+      "blockedConnections": []
+    },
+    "T269": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T270": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T271": {
+      "name": "Scientist Parker",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T272": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T273": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T274": {
+      "name": "Scientist Ed",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T275": {
+      "name": "Scientist Travis",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T276": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T277": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": ["I206"],
+      "blockedTrainers": ["T278"],
+      "blockedConnections": []
+    },
+    "T278": {
+      "name": "Giovanni silph co",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Silph Co.:0:b", "Saffron Gym:0:a", "Fighting Dojo:0:a"]
+    },
+    "T279": {
+      "name": "Team Rocket Grunt",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T280": {
+      "name": "Cool Trainer Naomi",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T281": {
+      "name": "Cool Trainer Rolando",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T282": {
+      "name": "Black Belt Daisuke",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T283": {
+      "name": "Juggler Nelson",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T284": {
+      "name": "Tamer Vincent",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T285": {
+      "name": "Juggler Gregory",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T286": {
+      "name": "Pokemaniac Dawson",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T287": {
+      "name": "Cool Trainer George",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T288": {
+      "name": "Cool Trainer Alexa",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T289": {
+      "name": "Cool Trainer Caroline",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T290": {
+      "name": "Cool Trainer Colby",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T291": {
+      "name": "Cool Couple Ray & Tyra",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T294": {
+      "name": "Swimmer Luis",
+      "mandatory": true,
+      "blockedItems": [],
+      "blockedTrainers": ["T295"],
+      "blockedConnections": []
+    },
+    "T295": {
+      "name": "Picknicker Diana",
+      "mandatory": true,
+      "blockedItems": [],
+      "blockedTrainers": ["T296"],
+      "blockedConnections": []
+    },
+    "T296": {
+      "name": "Misty",
+      "mandatory": true,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T297": {
+      "name": "Sailor Dwayne",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T300"],
+      "blockedConnections": []
+    },
+    "T298": {
+      "name": "Engineer Baily",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T300"],
+      "blockedConnections": []
+    },
+    "T299": {
+      "name": "Gentleman Tucker",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T300"],
+      "blockedConnections": []
+    },
+    "T300": {
+      "name": "Lt. Surge",
+      "mandatory": false,
+      "blockedItems": ["I8", "I7"],
+      "blockedTrainers": [],
+      "blockedConnections": ["Vermillion Gym:0:b", "cerulean-route9"]
+    },
+    "T301": {
+      "name": "Lass Kay",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T308"],
+      "blockedConnections": []
+    },
+    "T302": {
+      "name": "Beauty Bridget",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T308"],
+      "blockedConnections": []
+    },
+    "T303": {
+      "name": "Cooltrainer Mary",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T308"],
+      "blockedConnections": []
+    },
+    "T304": {
+      "name": "Lass Lisa",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T308"],
+      "blockedConnections": []
+    },
+    "T305": {
+      "name": "Picnicker Tina",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T308"],
+      "blockedConnections": []
+    },
+    "T306": {
+      "name": "Beauty Lori",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T308"],
+      "blockedConnections": []
+    },
+    "T307": {
+      "name": "Beauty Tamia",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T308"],
+      "blockedConnections": []
+    },
+    "T308": {
+      "name": "Erika",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Rocket Hideout:0:a", "Celadon Gym:0:b", "route5-saffron", "route7-saffron", "route8-saffron", "route6-saffron"]
+    },
+    "T309": {
+      "name": "Juggler Nate",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T315"],
+      "blockedConnections": []
+    },
+    "T310": {
+      "name": "Juggler Kayden",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T315"],
+      "blockedConnections": []
+    },
+    "T311": {
+      "name": "Juggler Kirk",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T315"],
+      "blockedConnections": []
+    },
+    "T312": {
+      "name": "Tamer Edgar",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T315"],
+      "blockedConnections": []
+    },
+    "T313": {
+      "name": "Tamer Phil",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T315"],
+      "blockedConnections": []
+    },
+    "T314": {
+      "name": "Juggler Shawn",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T315"],
+      "blockedConnections": []
+    },
+    "T315": {
+      "name": "Koga",
+      "mandatory": false,
+      "blockedItems": ["I147"],
+      "blockedTrainers": ["T28", "T210"],
+      "blockedConnections": ["Power Plant:0:a", "Silph Co.:0:a", "Fuschia Gym:0:b"]
+    },
+    "T316": {
+      "name": "Psychic Cameron",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T323"],
+      "blockedConnections": []
+    },
+    "T317": {
+      "name": "Psychic Tyron",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T323"],
+      "blockedConnections": []
+    },
+    "T318": {
+      "name": "Channeler Stacy",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T323"],
+      "blockedConnections": []
+    },
+    "T319": {
+      "name": "Psychic Preston",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T323"],
+      "blockedConnections": []
+    },
+    "T320": {
+      "name": "Channeler Amanda",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T323"],
+      "blockedConnections": []
+    },
+    "T321": {
+      "name": "Channeler Tasha",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T323"],
+      "blockedConnections": []
+    },
+    "T322": {
+      "name": "Psychic Johan",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T323"],
+      "blockedConnections": []
+    },
+    "T323": {
+      "name": "Sabrina",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["fuchsia-route19", "Saffron Gym:0:b", "pallet-route21"]
+    },
+    "T324": {
+      "name": "Black Belt Hideki",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T325": {
+      "name": "Black Belt Hitoshi",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T326": {
+      "name": "Black Belt Mike",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T327": {
+      "name": "Black Belt Aaron",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T328": {
+      "name": "Black Belt Koichi",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": []
+    },
+    "T329": {
+      "name": "Burgler Quinn",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T330"],
+      "blockedConnections": []
+    },
+    "T330": {
+      "name": "Super Nerd Erik",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T331"],
+      "blockedConnections": []
+    },
+    "T331": {
+      "name": "Super Nerd Avery",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T332"],
+      "blockedConnections": []
+    },
+    "T332": {
+      "name": "Burglar Ramon",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T333"],
+      "blockedConnections": []
+    },
+    "T333": {
+      "name": "Super Nerd Derek",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T334"],
+      "blockedConnections": []
+    },
+    "T334": {
+      "name": "Burglar Dusty",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T335"],
+      "blockedConnections": []
+    },
+    "T335": {
+      "name": "Super Nerd Zac",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T336"],
+      "blockedConnections": []
+    },
+    "T336": {
+      "name": "Blaine",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": [],
+      "blockedConnections": ["Viridian Gym:0:a", "Cinnabar Gym:0:b"]
+    },
+    "T337": {
+      "name": "Tamer Cole",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T345"],
+      "blockedConnections": []
+    },
+    "T338": {
+      "name": "Black Belt Kiyo",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T345"],
+      "blockedConnections": []
+    },
+    "T339": {
+      "name": "Cooltrainer Samuel",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T345"],
+      "blockedConnections": []
+    },
+    "T340": {
+      "name": "Cooltrainer Yuji",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T345"],
+      "blockedConnections": []
+    },
+    "T341": {
+      "name": "Black Belt Atsushi",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T345"],
+      "blockedConnections": []
+    },
+    "T342": {
+      "name": "Tamer Jason",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T345"],
+      "blockedConnections": []
+    },
+    "T343": {
+      "name": "Cooltrainer Warren",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T345"],
+      "blockedConnections": []
+    },
+    "T344": {
+      "name": "Black Belt Takashi",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T345"],
+      "blockedConnections": []
+    },
+    "T345": {
+      "name": "Giovanni Viridian",
+      "mandatory": false,
+      "blockedItems": [],
+      "blockedTrainers": ["T7"],
+      "blockedConnections": ["Viridian Gym:0:b"]
+    },
+    "league-indigo": {"name": "Lorelei", "mandatory": false, "blockedItems": [], "blockedTrainers": [], "blockedConnections": []},
+    "league-bruno": {"name": "Bruno", "mandatory": false, "blockedItems": [], "blockedTrainers": [], "blockedConnections": []},
+    "league-agatha": {"name": "Agatha", "mandatory": false, "blockedItems": [], "blockedTrainers": [], "blockedConnections": []},
+    "league-lance": {"name": "Lance", "mandatory": false, "blockedItems": [], "blockedTrainers": [], "blockedConnections": []},
+    "league-champion": {"name": "Champion", "mandatory": false, "blockedItems": [], "blockedTrainers": [], "blockedConnections": []}
+  }
+}

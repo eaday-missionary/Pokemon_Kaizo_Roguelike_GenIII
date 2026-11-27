@@ -15,7 +15,7 @@ test('all 386 species have original yields and all six growth curves reach Gen I
 	assert.equal(experience('MEDIUM_SLOW', 5), 135);
 	assert.equal(speciesData.swampert.exp, 210);
 });
-test('level scales real stats and both battlers expose total stats', () => {
+test('level scales real stats and opponents expose only BST', () => {
 	const low = createBattle(team(1)), high = createBattle(team(100));
 	try {
 		const a = snapshot(low), b = snapshot(high);
@@ -24,7 +24,8 @@ test('level scales real stats and both battlers expose total stats', () => {
 		assert.deepEqual(b.player[0].xpProgress, { current: 0, needed: 0 });
 		assert.equal(a.opponent[0].level, 100);
 		for (const k of ['hp', 'atk', 'def', 'spa', 'spd', 'spe']) assert.ok(a.player[0].stats[k] < b.player[0].stats[k]);
-		assert.equal(a.opponent[0].stats.hp, a.opponent[0].maxhp);
+		assert.equal(a.opponent[0].stats, undefined);
+		assert.equal(a.opponent[0].bst, Object.values(low.p2.active[0].baseSpecies.baseStats).reduce((a,b)=>a+b,0));
 		assert.equal(a.opponent[0].baseStats, undefined);
 		assert.equal(a.player[0].moves[0].category, 'Special');
 		assert.equal(a.player[0].moves[1].category, 'Physical');

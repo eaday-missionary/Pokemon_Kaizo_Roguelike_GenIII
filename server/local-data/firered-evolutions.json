@@ -1,0 +1,1266 @@
+{
+  "bulbasaur": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "ivysaur"
+    }
+  ],
+  "ivysaur": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 32,
+      "target": "venusaur"
+    }
+  ],
+  "charmander": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "charmeleon"
+    }
+  ],
+  "charmeleon": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 36,
+      "target": "charizard"
+    }
+  ],
+  "squirtle": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "wartortle"
+    }
+  ],
+  "wartortle": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 36,
+      "target": "blastoise"
+    }
+  ],
+  "caterpie": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 7,
+      "target": "metapod"
+    }
+  ],
+  "metapod": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 10,
+      "target": "butterfree"
+    }
+  ],
+  "weedle": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 7,
+      "target": "kakuna"
+    }
+  ],
+  "kakuna": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 10,
+      "target": "beedrill"
+    }
+  ],
+  "pidgey": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 18,
+      "target": "pidgeotto"
+    }
+  ],
+  "pidgeotto": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 36,
+      "target": "pidgeot"
+    }
+  ],
+  "rattata": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 20,
+      "target": "raticate"
+    }
+  ],
+  "spearow": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 20,
+      "target": "fearow"
+    }
+  ],
+  "ekans": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 22,
+      "target": "arbok"
+    }
+  ],
+  "pikachu": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_THUNDER_STONE",
+      "target": "raichu"
+    }
+  ],
+  "sandshrew": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 22,
+      "target": "sandslash"
+    }
+  ],
+  "nidoranf": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "nidorina"
+    }
+  ],
+  "nidorina": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_MOON_STONE",
+      "target": "nidoqueen"
+    }
+  ],
+  "nidoranm": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "nidorino"
+    }
+  ],
+  "nidorino": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_MOON_STONE",
+      "target": "nidoking"
+    }
+  ],
+  "clefairy": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_MOON_STONE",
+      "target": "clefable"
+    }
+  ],
+  "vulpix": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_FIRE_STONE",
+      "target": "ninetales"
+    }
+  ],
+  "jigglypuff": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_MOON_STONE",
+      "target": "wigglytuff"
+    }
+  ],
+  "zubat": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 22,
+      "target": "golbat"
+    }
+  ],
+  "golbat": [
+    {
+      "method": "EVO_FRIENDSHIP",
+      "parameter": 0,
+      "target": "crobat"
+    }
+  ],
+  "oddish": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 21,
+      "target": "gloom"
+    }
+  ],
+  "gloom": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_LEAF_STONE",
+      "target": "vileplume"
+    },
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_SUN_STONE",
+      "target": "bellossom"
+    }
+  ],
+  "paras": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 24,
+      "target": "parasect"
+    }
+  ],
+  "venonat": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 31,
+      "target": "venomoth"
+    }
+  ],
+  "diglett": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 26,
+      "target": "dugtrio"
+    }
+  ],
+  "meowth": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 28,
+      "target": "persian"
+    }
+  ],
+  "psyduck": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 33,
+      "target": "golduck"
+    }
+  ],
+  "mankey": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 28,
+      "target": "primeape"
+    }
+  ],
+  "growlithe": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_FIRE_STONE",
+      "target": "arcanine"
+    }
+  ],
+  "poliwag": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 25,
+      "target": "poliwhirl"
+    }
+  ],
+  "poliwhirl": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_WATER_STONE",
+      "target": "poliwrath"
+    },
+    {
+      "method": "EVO_TRADE_ITEM",
+      "parameter": "ITEM_KINGS_ROCK",
+      "target": "politoed"
+    }
+  ],
+  "abra": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "kadabra"
+    }
+  ],
+  "kadabra": [
+    {
+      "method": "EVO_TRADE",
+      "parameter": 0,
+      "target": "alakazam"
+    }
+  ],
+  "machop": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 28,
+      "target": "machoke"
+    }
+  ],
+  "machoke": [
+    {
+      "method": "EVO_TRADE",
+      "parameter": 0,
+      "target": "machamp"
+    }
+  ],
+  "bellsprout": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 21,
+      "target": "weepinbell"
+    }
+  ],
+  "weepinbell": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_LEAF_STONE",
+      "target": "victreebel"
+    }
+  ],
+  "tentacool": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "tentacruel"
+    }
+  ],
+  "geodude": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 25,
+      "target": "graveler"
+    }
+  ],
+  "graveler": [
+    {
+      "method": "EVO_TRADE",
+      "parameter": 0,
+      "target": "golem"
+    }
+  ],
+  "ponyta": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 40,
+      "target": "rapidash"
+    }
+  ],
+  "slowpoke": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 37,
+      "target": "slowbro"
+    },
+    {
+      "method": "EVO_TRADE_ITEM",
+      "parameter": "ITEM_KINGS_ROCK",
+      "target": "slowking"
+    }
+  ],
+  "magnemite": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "magneton"
+    }
+  ],
+  "doduo": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 31,
+      "target": "dodrio"
+    }
+  ],
+  "seel": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 34,
+      "target": "dewgong"
+    }
+  ],
+  "grimer": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 38,
+      "target": "muk"
+    }
+  ],
+  "shellder": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_WATER_STONE",
+      "target": "cloyster"
+    }
+  ],
+  "gastly": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 25,
+      "target": "haunter"
+    }
+  ],
+  "haunter": [
+    {
+      "method": "EVO_TRADE",
+      "parameter": 0,
+      "target": "gengar"
+    }
+  ],
+  "onix": [
+    {
+      "method": "EVO_TRADE_ITEM",
+      "parameter": "ITEM_METAL_COAT",
+      "target": "steelix"
+    }
+  ],
+  "drowzee": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 26,
+      "target": "hypno"
+    }
+  ],
+  "krabby": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 28,
+      "target": "kingler"
+    }
+  ],
+  "voltorb": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "electrode"
+    }
+  ],
+  "exeggcute": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_LEAF_STONE",
+      "target": "exeggutor"
+    }
+  ],
+  "cubone": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 28,
+      "target": "marowak"
+    }
+  ],
+  "koffing": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 35,
+      "target": "weezing"
+    }
+  ],
+  "rhyhorn": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 42,
+      "target": "rhydon"
+    }
+  ],
+  "chansey": [
+    {
+      "method": "EVO_FRIENDSHIP",
+      "parameter": 0,
+      "target": "blissey"
+    }
+  ],
+  "horsea": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 32,
+      "target": "seadra"
+    }
+  ],
+  "seadra": [
+    {
+      "method": "EVO_TRADE_ITEM",
+      "parameter": "ITEM_DRAGON_SCALE",
+      "target": "kingdra"
+    }
+  ],
+  "goldeen": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 33,
+      "target": "seaking"
+    }
+  ],
+  "staryu": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_WATER_STONE",
+      "target": "starmie"
+    }
+  ],
+  "scyther": [
+    {
+      "method": "EVO_TRADE_ITEM",
+      "parameter": "ITEM_METAL_COAT",
+      "target": "scizor"
+    }
+  ],
+  "magikarp": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 20,
+      "target": "gyarados"
+    }
+  ],
+  "eevee": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_THUNDER_STONE",
+      "target": "jolteon"
+    },
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_WATER_STONE",
+      "target": "vaporeon"
+    },
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_FIRE_STONE",
+      "target": "flareon"
+    },
+    {
+      "method": "EVO_FRIENDSHIP_DAY",
+      "parameter": 0,
+      "target": "espeon"
+    },
+    {
+      "method": "EVO_FRIENDSHIP_NIGHT",
+      "parameter": 0,
+      "target": "umbreon"
+    }
+  ],
+  "porygon": [
+    {
+      "method": "EVO_TRADE_ITEM",
+      "parameter": "ITEM_UP_GRADE",
+      "target": "porygon2"
+    }
+  ],
+  "omanyte": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 40,
+      "target": "omastar"
+    }
+  ],
+  "kabuto": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 40,
+      "target": "kabutops"
+    }
+  ],
+  "dratini": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "dragonair"
+    }
+  ],
+  "dragonair": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 55,
+      "target": "dragonite"
+    }
+  ],
+  "chikorita": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "bayleef"
+    }
+  ],
+  "bayleef": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 32,
+      "target": "meganium"
+    }
+  ],
+  "cyndaquil": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 14,
+      "target": "quilava"
+    }
+  ],
+  "quilava": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 36,
+      "target": "typhlosion"
+    }
+  ],
+  "totodile": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 18,
+      "target": "croconaw"
+    }
+  ],
+  "croconaw": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "feraligatr"
+    }
+  ],
+  "sentret": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 15,
+      "target": "furret"
+    }
+  ],
+  "hoothoot": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 20,
+      "target": "noctowl"
+    }
+  ],
+  "ledyba": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 18,
+      "target": "ledian"
+    }
+  ],
+  "spinarak": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 22,
+      "target": "ariados"
+    }
+  ],
+  "chinchou": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 27,
+      "target": "lanturn"
+    }
+  ],
+  "pichu": [
+    {
+      "method": "EVO_FRIENDSHIP",
+      "parameter": 0,
+      "target": "pikachu"
+    }
+  ],
+  "cleffa": [
+    {
+      "method": "EVO_FRIENDSHIP",
+      "parameter": 0,
+      "target": "clefairy"
+    }
+  ],
+  "igglybuff": [
+    {
+      "method": "EVO_FRIENDSHIP",
+      "parameter": 0,
+      "target": "jigglypuff"
+    }
+  ],
+  "togepi": [
+    {
+      "method": "EVO_FRIENDSHIP",
+      "parameter": 0,
+      "target": "togetic"
+    }
+  ],
+  "natu": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 25,
+      "target": "xatu"
+    }
+  ],
+  "mareep": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 15,
+      "target": "flaaffy"
+    }
+  ],
+  "flaaffy": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "ampharos"
+    }
+  ],
+  "marill": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 18,
+      "target": "azumarill"
+    }
+  ],
+  "hoppip": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 18,
+      "target": "skiploom"
+    }
+  ],
+  "skiploom": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 27,
+      "target": "jumpluff"
+    }
+  ],
+  "sunkern": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_SUN_STONE",
+      "target": "sunflora"
+    }
+  ],
+  "wooper": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 20,
+      "target": "quagsire"
+    }
+  ],
+  "pineco": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 31,
+      "target": "forretress"
+    }
+  ],
+  "snubbull": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 23,
+      "target": "granbull"
+    }
+  ],
+  "teddiursa": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "ursaring"
+    }
+  ],
+  "slugma": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 38,
+      "target": "magcargo"
+    }
+  ],
+  "swinub": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 33,
+      "target": "piloswine"
+    }
+  ],
+  "remoraid": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 25,
+      "target": "octillery"
+    }
+  ],
+  "houndour": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 24,
+      "target": "houndoom"
+    }
+  ],
+  "phanpy": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 25,
+      "target": "donphan"
+    }
+  ],
+  "tyrogue": [
+    {
+      "method": "EVO_LEVEL_ATK_LT_DEF",
+      "parameter": 20,
+      "target": "hitmonchan"
+    },
+    {
+      "method": "EVO_LEVEL_ATK_GT_DEF",
+      "parameter": 20,
+      "target": "hitmonlee"
+    },
+    {
+      "method": "EVO_LEVEL_ATK_EQ_DEF",
+      "parameter": 20,
+      "target": "hitmontop"
+    }
+  ],
+  "smoochum": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "jynx"
+    }
+  ],
+  "elekid": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "electabuzz"
+    }
+  ],
+  "magby": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "magmar"
+    }
+  ],
+  "larvitar": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "pupitar"
+    }
+  ],
+  "pupitar": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 55,
+      "target": "tyranitar"
+    }
+  ],
+  "treecko": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "grovyle"
+    }
+  ],
+  "grovyle": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 36,
+      "target": "sceptile"
+    }
+  ],
+  "torchic": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "combusken"
+    }
+  ],
+  "combusken": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 36,
+      "target": "blaziken"
+    }
+  ],
+  "mudkip": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 16,
+      "target": "marshtomp"
+    }
+  ],
+  "marshtomp": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 36,
+      "target": "swampert"
+    }
+  ],
+  "poochyena": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 18,
+      "target": "mightyena"
+    }
+  ],
+  "zigzagoon": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 20,
+      "target": "linoone"
+    }
+  ],
+  "wurmple": [
+    {
+      "method": "EVO_LEVEL_SILCOON",
+      "parameter": 7,
+      "target": "silcoon"
+    },
+    {
+      "method": "EVO_LEVEL_CASCOON",
+      "parameter": 7,
+      "target": "cascoon"
+    }
+  ],
+  "silcoon": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 10,
+      "target": "beautifly"
+    }
+  ],
+  "cascoon": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 10,
+      "target": "dustox"
+    }
+  ],
+  "lotad": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 14,
+      "target": "lombre"
+    }
+  ],
+  "lombre": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_WATER_STONE",
+      "target": "ludicolo"
+    }
+  ],
+  "seedot": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 14,
+      "target": "nuzleaf"
+    }
+  ],
+  "nuzleaf": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_LEAF_STONE",
+      "target": "shiftry"
+    }
+  ],
+  "nincada": [
+    {
+      "method": "EVO_LEVEL_NINJASK",
+      "parameter": 20,
+      "target": "ninjask"
+    },
+    {
+      "method": "EVO_LEVEL_SHEDINJA",
+      "parameter": 20,
+      "target": "shedinja"
+    }
+  ],
+  "taillow": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 22,
+      "target": "swellow"
+    }
+  ],
+  "shroomish": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 23,
+      "target": "breloom"
+    }
+  ],
+  "wingull": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 25,
+      "target": "pelipper"
+    }
+  ],
+  "surskit": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 22,
+      "target": "masquerain"
+    }
+  ],
+  "wailmer": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 40,
+      "target": "wailord"
+    }
+  ],
+  "skitty": [
+    {
+      "method": "EVO_ITEM",
+      "parameter": "ITEM_MOON_STONE",
+      "target": "delcatty"
+    }
+  ],
+  "baltoy": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 36,
+      "target": "claydol"
+    }
+  ],
+  "barboach": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "whiscash"
+    }
+  ],
+  "corphish": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "crawdaunt"
+    }
+  ],
+  "feebas": [
+    {
+      "method": "EVO_BEAUTY",
+      "parameter": 170,
+      "target": "milotic"
+    }
+  ],
+  "carvanha": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "sharpedo"
+    }
+  ],
+  "trapinch": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 35,
+      "target": "vibrava"
+    }
+  ],
+  "vibrava": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 45,
+      "target": "flygon"
+    }
+  ],
+  "makuhita": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 24,
+      "target": "hariyama"
+    }
+  ],
+  "electrike": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 26,
+      "target": "manectric"
+    }
+  ],
+  "numel": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 33,
+      "target": "camerupt"
+    }
+  ],
+  "spheal": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 32,
+      "target": "sealeo"
+    }
+  ],
+  "sealeo": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 44,
+      "target": "walrein"
+    }
+  ],
+  "cacnea": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 32,
+      "target": "cacturne"
+    }
+  ],
+  "snorunt": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 42,
+      "target": "glalie"
+    }
+  ],
+  "azurill": [
+    {
+      "method": "EVO_FRIENDSHIP",
+      "parameter": 0,
+      "target": "marill"
+    }
+  ],
+  "spoink": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 32,
+      "target": "grumpig"
+    }
+  ],
+  "meditite": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 37,
+      "target": "medicham"
+    }
+  ],
+  "swablu": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 35,
+      "target": "altaria"
+    }
+  ],
+  "wynaut": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 15,
+      "target": "wobbuffet"
+    }
+  ],
+  "duskull": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 37,
+      "target": "dusclops"
+    }
+  ],
+  "slakoth": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 18,
+      "target": "vigoroth"
+    }
+  ],
+  "vigoroth": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 36,
+      "target": "slaking"
+    }
+  ],
+  "gulpin": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 26,
+      "target": "swalot"
+    }
+  ],
+  "whismur": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 20,
+      "target": "loudred"
+    }
+  ],
+  "loudred": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 40,
+      "target": "exploud"
+    }
+  ],
+  "clamperl": [
+    {
+      "method": "EVO_TRADE_ITEM",
+      "parameter": "ITEM_DEEP_SEA_TOOTH",
+      "target": "huntail"
+    },
+    {
+      "method": "EVO_TRADE_ITEM",
+      "parameter": "ITEM_DEEP_SEA_SCALE",
+      "target": "gorebyss"
+    }
+  ],
+  "shuppet": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 37,
+      "target": "banette"
+    }
+  ],
+  "aron": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 32,
+      "target": "lairon"
+    }
+  ],
+  "lairon": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 42,
+      "target": "aggron"
+    }
+  ],
+  "lileep": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 40,
+      "target": "cradily"
+    }
+  ],
+  "anorith": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 40,
+      "target": "armaldo"
+    }
+  ],
+  "ralts": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 20,
+      "target": "kirlia"
+    }
+  ],
+  "kirlia": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "gardevoir"
+    }
+  ],
+  "bagon": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 30,
+      "target": "shelgon"
+    }
+  ],
+  "shelgon": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 50,
+      "target": "salamence"
+    }
+  ],
+  "beldum": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 20,
+      "target": "metang"
+    }
+  ],
+  "metang": [
+    {
+      "method": "EVO_LEVEL",
+      "parameter": 45,
+      "target": "metagross"
+    }
+  ]
+}

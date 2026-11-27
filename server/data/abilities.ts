@@ -242,7 +242,9 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 	"effectspore": {
 		onDamagingHit(damage, target, source, move) {
 									if (damage && move.flags['contact'] && this.randomChance(1, 10)) {
-										const status = this.sample(['slp', 'par', 'psn']);
+										let roll;
+										do { roll = this.random(4); } while (!roll);
+										const status = ['', 'slp', 'psn', 'par'][roll];
 										source.trySetStatus(status, target);
 									}
 								},
@@ -867,7 +869,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		onResidualOrder: 10,
 		onResidualSubOrder: 3,
 		onResidual(pokemon) {
-									if (pokemon.hp && pokemon.status && this.randomChance(33, 100)) {
+									if (pokemon.hp && pokemon.status && this.randomChance(1, 3)) {
 										this.debug('shed skin');
 										this.add('-activate', pokemon, 'ability: Shed Skin');
 										pokemon.cureStatus();

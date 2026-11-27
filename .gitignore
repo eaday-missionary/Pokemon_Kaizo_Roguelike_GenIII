@@ -6,3 +6,9 @@ node_modules/
 *.key
 .DS_Store
 Thumbs.db
+.research/
+server/local-saves/
+
+# Local server startup diagnostics
+/_kanto-server.log
+/_kanto-server-error.log

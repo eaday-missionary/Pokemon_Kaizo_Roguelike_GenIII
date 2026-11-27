@@ -1,7 +1,9 @@
 'use strict';
 // Preview without executing callbacks, which can mutate multi-turn state.
 function moveDisplay(b, p, t, id) {
- const m = b.dex.moves.get(id), v = p.volatiles;
+ const original = b.dex.moves.get(id);
+ const env = require('./dist/data/mods/gen3local/terrain').environment(b);
+ const m = original.id === 'naturepower' ? b.dex.moves.get(env.naturePower) : original, v = p.volatiles;
  let power = m.basePower, type = m.type, variable = !!m.basePowerCallback;
  switch (m.id) {
  case 'hiddenpower': power = p.hpPower; type = p.hpType; break;
@@ -44,6 +46,7 @@ function moveDisplay(b, p, t, id) {
   if ((type === 'Ground' && t.hasAbility('levitate')) || (type === 'Fire' && t.hasAbility('flashfire')) || (type === 'Water' && t.hasAbility('waterabsorb')) || (type === 'Electric' && t.hasAbility('voltabsorb')) || (t.hasAbility('wonderguard') && effectiveness <= 1 && !m.damage && !m.ohko)) effectiveness = 0;
  }
  if (m.damageCallback) variable = true;
- return { power: m.category === 'Status' ? null : m.ohko ? 'OHKO' : m.damage === 'level' ? `Damage ${p.level}` : m.damage ? (typeof m.damage === 'number' ? `Damage ${m.damage}` : 'Variable damage') : m.damageCallback ? 'Variable damage' : power, variable, effectiveness };
+ const stab = m.category !== 'Status' && !m.damage && !m.damageCallback && !m.ohko && m.id !== 'struggle' && p.hasType(type);
+ return { type: m.type, category: m.category, accuracy: m.accuracy, calledMove: original.id === 'naturepower' ? m.name : undefined, terrainEffect: original.id === 'secretpower' ? ({indoor:'30% paralysis',outdoor:'30% sleep',cave:'30% flinch',water:'30% Attack -1'})[b.battleLocation?.terrain || 'indoor'] : original.id === 'camouflage' ? `Become ${env.camouflage} type` : undefined, contact: !!m.flags.contact, stab, power: m.category === 'Status' ? null : m.ohko ? 'OHKO' : m.damage === 'level' ? `Damage ${p.level}` : m.damage ? (typeof m.damage === 'number' ? `Damage ${m.damage}` : 'Variable damage') : m.damageCallback ? 'Variable damage' : power, variable, effectiveness };
 }
 module.exports = { moveDisplay };

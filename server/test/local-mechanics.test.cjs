@@ -31,6 +31,36 @@ function damage(b, move, critical = false) {
 	return b.actions.getDamage(b.p1.active[0], b.p2.active[0], activeMove, true);
 }
 
+test('STAB applies 1.5x before the damage roll and previews follow current typing', () => {
+ const { moveDisplay } = require('../local-move-display.cjs');
+ const b = fixture();
+ try {
+  const p = b.p1.active[0], target = b.p2.active[0];
+  b.randomizer = n => n;
+  p.setType('Normal');
+  const neutral = damage(b, 'Surf');
+  assert.equal(moveDisplay(b, p, target, 'surf').stab, false);
+  p.setType('Water');
+  assert.equal(damage(b, 'Surf'), Math.floor(neutral * 1.5));
+  assert.equal(moveDisplay(b, p, target, 'surf').stab, true);
+  assert.equal(moveDisplay(b, p, target, 'raindance').stab, false);
+  p.setType('Fighting');
+  assert.equal(moveDisplay(b, p, target, 'seismictoss').stab, false);
+ } finally { b.destroy(); }
+});
+
+test('normal simulator accepts custom abilities, moves and total stats on both sides', () => {
+ const set = { species: 'Mew', ability: 'Huge Power', level: 50, moves: ['Surf'], customStats: { hp: 777, atk: 123, spe: 45 } };
+ const b = createBattle([structuredClone(set)], [structuredClone(set)]);
+ try {
+  for (const p of b.getAllPokemon()) {
+   assert.equal(p.ability, 'hugepower'); assert.equal(p.hp, 777);
+   assert.equal(p.baseStoredStats.atk, 123); assert.equal(p.storedStats.spe, 45);
+  }
+ } finally { b.destroy(); }
+ assert.throws(() => createBattle([{ ...set, customStats: { hp: -1 } }], [set]), /Stats/);
+});
+
 test('all National Dex species, including event legendaries, validate and enter battle', () => {
 	const validator = new TeamValidator('gen3roguelike');
 	let count = 0;
@@ -321,6 +351,8 @@ test('multihits report actual hit counts and FireRed contact abilities use one-i
 		const b = fixture({ level: 1, moves: [moveName] });
 		try {
 			b.sample = list => list.includes(5) ? 5 : list[0];
+			const random = b.random.bind(b);
+			b.random = (m,n) => m === 4 && n === undefined ? 3 : random(m,n);
 			b.randomChance = (n, d) => d === 100;
 			b.makeChoices('move 1', 'move 1');
 			const log = snapshot(b).log;
@@ -504,4 +536,22 @@ test('FireRed descriptions cover every Gen III move and ability', () => {
  for (const m of dex.moves.all().filter(m => m.exists && m.num > 0 && m.num <= 354)) assert.ok(descriptions.moves[m.id], m.id);
  for (const a of dex.abilities.all().filter(a => a.exists)) assert.ok(descriptions.abilities[a.id], a.id);
  assert.equal(descriptions.abilities.sturdy, 'Negates 1-hit KO attacks.');
+});
+
+
+test('contact abilities follow FireRed contact flags independently of damage category', () => {
+ for (const [ability, status] of [['Static','par'],['Flame Body','brn'],['Poison Point','psn']]) {
+  for (const [move, contact, category] of [['Ice Punch',true,'Special'],['Thunderbolt',false,'Special'],['Earthquake',false,'Physical'],['Tackle',true,'Physical']]) {
+   const b=fixture({ability:'Run Away',moves:[move]}, {ability,moves:['Splash']});
+   try {
+    const m=b.dex.moves.get(move);
+    assert.equal(m.category,category);assert.equal(!!m.flags.contact,contact);
+    b.randomChance=(n,d)=>d===3 || d===100;
+    b.makeChoices('move 1','move 1');
+    assert.equal(b.p1.active[0].status,contact?status:'',`${ability}: ${move}`);
+    const preview=require('../local-move-display.cjs').moveDisplay(b,b.p1.active[0],b.p2.active[0],m.id);
+    assert.equal(preview.contact,contact);
+   } finally {b.destroy();}
+  }
+ }
 });

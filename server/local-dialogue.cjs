@@ -6,7 +6,10 @@ const { Dex } = require('./dist/sim');
 const dex = Dex.mod('gen3');
 const id = value => String(value || '').replace(/^(move|ability|item): /, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const upper = value => String(value || '').toUpperCase();
-const moveName = value => moves[dex.moves.get(value).num] || upper(value);
+const moveName = value => {
+ const move=dex.moves.get(String(value || '').replace(/^move: /, ''));
+ return (move.num > 0 && moves[move.num]) || upper(move.name || value);
+};
 const abilityName = value => abilities[id(value)] || upper(value);
 const itemName = value => items[id(value)] || upper(value);
 const statNames = { atk: 'ATTACK', def: 'DEFENSE', spa: 'SP. ATK', spd: 'SP. DEF', spe: 'SPEED', accuracy: 'accuracy', evasion: 'evasiveness' };

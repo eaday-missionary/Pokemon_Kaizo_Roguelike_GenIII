@@ -4874,13 +4874,13 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		priority: 0,
 		flags: { protect: 1, mirror: 1, metronome: 1 },
 		onModifyMove(move, pokemon, target) {
-									const rand = this.random(10);
-									if (rand < 2) {
+									const rand = this.random(256);
+									if (rand >= 204) {
 										move.heal = [1, 4];
 										move.infiltrates = true;
-									} else if (rand < 6) {
+									} else if (rand < 102) {
 										move.basePower = 40;
-									} else if (rand < 9) {
+									} else if (rand < 178) {
 										move.basePower = 80;
 									} else {
 										move.basePower = 120;
@@ -5010,7 +5010,9 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		accuracy: 80,
 		basePower: 0,
 		damageCallback(pokemon) {
-									return (this.random(50, 151) * pokemon.level) / 100;
+									let roll;
+									do { roll = this.random(16); } while (roll > 10);
+									return ((50 + roll * 10) * pokemon.level) / 100;
 								},
 		category: "Special",
 		isNonstandard: null,
